@@ -17,11 +17,11 @@ C# 词法分析器系列博文
 
 [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 &nbsp;
-Cyjb.Compiler 命名空间包含与编译原理相关的类。
+Cyjb.Compiler 命名空间包含与语法规则定义，以及获取词法分析器相关的类。
 
 [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
 &nbsp;
-Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构建词法分析器。
+Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构造词法分析器。
 
 [Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)
 &nbsp;

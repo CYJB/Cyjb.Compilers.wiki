@@ -1,6 +1,6 @@
 ﻿# Cyjb.Compiler.Lexer 命名空间 #
 
-Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构建词法分析器。
+Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构造词法分析器。
 
 ## 类 ##
 
@@ -43,6 +43,10 @@ Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类
 [TrailingType](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.TrailingType)
 &nbsp;
 向前看符号的类型。
+
+## 备注 ##
+
+关于词法分析的相关信息，请参考我的系列博文[《C# 词法分析器（一）词法分析介绍》](http://www.cnblogs.com/cyjb/archive/p/LexerIntroduce.html)。
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

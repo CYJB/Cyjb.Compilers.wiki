@@ -250,11 +250,50 @@
 初始的词法分析器上下文。
 
 
+## 备注 ##
+
+关于词法分析的相关信息，请参考我的系列博文[《C# 词法分析器（一）词法分析介绍》](http://www.cnblogs.com/cyjb/archive/p/LexerIntroduce.html)。
+
+## 示例 ##
+
+下面简单的构造一个数学算式的词法分析器：
+
+	Grammar grammar = new Grammar();
+	// 终结符的定义。
+	grammar.DefineSymbol("digits", "[0-9]+", c => c.Accept(int.Parse(c.Text)));
+	grammar.DefineSymbol("+", "\\+");
+	grammar.DefineSymbol("-", "\\-");
+	grammar.DefineSymbol("*", "\\*");
+	grammar.DefineSymbol("/", "\\/");
+	grammar.DefineSymbol("^", "\\^");
+	grammar.DefineSymbol("(", "\\(");
+	grammar.DefineSymbol(")", "\\)");
+	// 吃掉所有空白。
+	grammar.DefineSymbol("\\s", c => { });
+	// 要分析的源文件。
+	string source = "1 + 20 * 3 / 4*(5+6)";
+	// 构造词法分析器。
+	TokenReader reader = grammar.GetReader(source);
+	while (true) {
+		Token token = reader.ReadToken();
+		Console.WriteLine(token);
+		if (token.IsEndOfFile) {
+			break;
+		}
+	}
+
+
+
 ## 请参见 ##
 
 **参考**
 
+ - [Grammar.LexerRule](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.LexerRule)
  - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
+
+**其它资源**
+
+ - [《C# 词法分析器（一）词法分析介绍》](http://www.cnblogs.com/cyjb/archive/p/LexerIntroduce.html)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -66,5 +66,9 @@ Cyjb.Compiler.RegularExpressions 命名空间包含与编译原理中正则表�
 &nbsp;
 提供用于设置正则表达式选项的枚举值。
 
+## 备注 ##
+
+这里的正则表达式，与 [.NET Framework 正则表达式](http://msdn.microsoft.com/ZH-CN/library/vstudio/hs600312(v=vs.110).aspx)不同，它是专门用于定义词法的。更多信息请参考我的系列博文 [《C# 词法分析器（三）正则表达式》](http://www.cnblogs.com/cyjb/archive/p/LexerRegex.html)。
+
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
