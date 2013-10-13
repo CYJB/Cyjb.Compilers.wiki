@@ -10,7 +10,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[AnyChar](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.AnyChar_)
+[AnyChar](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.AnyChar_)
 &nbsp; 
 返回表示处换行以外任意字符的正则表达式。
 
@@ -18,7 +18,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[AnyChar(bool)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.AnyChar_Boolean)
+[AnyChar(bool)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.AnyChar_Boolean)
 &nbsp; 
 返回表示任意字符的正则表达式。
 
@@ -27,8 +27,8 @@
 
 **参考**
 
- - [Regex 类](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex)
- - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)
+ - [Regex 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex)
+ - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

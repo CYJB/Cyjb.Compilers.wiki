@@ -2,7 +2,7 @@
 
 返回指定源文件的允许拒绝的词法单元读取器。
 
-**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)  
+**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -27,9 +27,9 @@
 
 **参考**
 
- - [GetRejectableReader 重载](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Grammar.GetRejectableReader)
- - [Grammar 类](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Grammar)
- - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)
+ - [GetRejectableReader 重载](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.GetRejectableReader)
+ - [Grammar 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar)
+ - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

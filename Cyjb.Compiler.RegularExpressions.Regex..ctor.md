@@ -1,8 +1,8 @@
 ﻿# Regex 构造函数 () #
 
-初始化 [Regex](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex) 类的新实例。
+初始化 [Regex](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex) 类的新实例。
 
-**命名空间：** [Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)  
+**命名空间：** [Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -14,8 +14,8 @@
 
 **参考**
 
- - [Regex 类](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex)
- - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)
+ - [Regex 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex)
+ - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

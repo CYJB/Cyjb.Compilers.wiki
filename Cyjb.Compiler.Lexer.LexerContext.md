@@ -2,7 +2,7 @@
 
 表示词法分析器的上下文。
 
-**命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)  
+**命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -15,23 +15,23 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[LexerContext(int, string, LexerContextType)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext..ctor)
+[LexerContext(int, string, LexerContextType)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext..ctor)
 &nbsp; 
-使用上下文的索引、标签和类型初始化 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext) 结构的新实例。
+使用上下文的索引、标签和类型初始化 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext) 结构的新实例。
 
 
 ## 属性 ##
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[ContextType](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.ContextType)
+[ContextType](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.ContextType)
 &nbsp; 
 获取当前上下文的类型。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Label](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.Label)
+[Label](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.Label)
 &nbsp; 
 获取当前上下文的标签。
 
@@ -40,14 +40,14 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Equals(object)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.Equals_Object)
+[Equals(object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.Equals_Object)
 &nbsp; 
-确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext)。
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext)。
 （重写 [ValueType.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/2dts52z7)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Equals(LexerContext)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.Equals_LexerContext)
+[Equals(LexerContext)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.Equals_LexerContext)
 &nbsp; 
 指示当前对象是否等于同一类型的另一个对象。
 
@@ -61,9 +61,9 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetHashCode](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.GetHashCode)
+[GetHashCode](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.GetHashCode)
 &nbsp; 
-用于 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext) 类型的哈希函数。
+用于 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext) 类型的哈希函数。
 （重写 [ValueType.GetHashCode()](http://msdn2.microsoft.com/zh-CN/library/y3509fc2)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -82,7 +82,7 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[ToString](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.ToString)
+[ToString](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.ToString)
 &nbsp; 
 返回当前对象的字符串表示形式。
 （重写 [ValueType.ToString()](http://msdn2.microsoft.com/zh-CN/library/wb77sz3h)）
@@ -92,24 +92,24 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Equality](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.op_Equality)
+[Equality](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.op_Equality)
 &nbsp; 
-判断两个 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext) 是否相同。
+判断两个 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext) 是否相同。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Inequality](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.op_Inequality)
+[Inequality](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.op_Inequality)
 &nbsp; 
-判断两个 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext) 是否不同。
+判断两个 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext) 是否不同。
 
 
 ## 请参见 ##
 
 **参考**
 
- - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)
+ - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

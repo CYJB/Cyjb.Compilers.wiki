@@ -5,9 +5,9 @@
 ## 继承层次结构 ##
 
  - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
- - &nbsp;&nbsp;[Cyjb.Compiler.Symbol](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Symbol)
+ - &nbsp;&nbsp;[Cyjb.Compiler.Symbol](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Symbol)
 
-**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)  
+**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -20,16 +20,16 @@
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[Symbol(string, int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Symbol..ctor)
+[Symbol(string, int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Symbol..ctor)
 &nbsp; 
-使用符号的标识符初始化 [Symbol](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Symbol) 类的新实例。
+使用符号的标识符初始化 [Symbol](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Symbol) 类的新实例。
 
 
 ## 属性 ##
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Id](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Symbol.Id)
+[Id](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Symbol.Id)
 &nbsp; 
 获取当前符号的标识符。
 
@@ -82,7 +82,7 @@
 
 **参考**
 
- - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)
+ - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

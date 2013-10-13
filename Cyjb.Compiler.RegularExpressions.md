@@ -6,55 +6,55 @@ Cyjb.Compiler.RegularExpressions 命名空间包含与编译原理中正则表�
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[AlternationExp](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.AlternationExp)
+[AlternationExp](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.AlternationExp)
 &nbsp;
 表示并联的正则表达式。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[AnchorExp](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.AnchorExp)
+[AnchorExp](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.AnchorExp)
 &nbsp;
 表示定位点的正则表达式。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[CharClassExp](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.CharClassExp)
+[CharClassExp](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.CharClassExp)
 &nbsp;
 表示字符类的正则表达式。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[ConcatenationExp](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.ConcatenationExp)
+[ConcatenationExp](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.ConcatenationExp)
 &nbsp;
 表示连接的正则表达式。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[EndOfFileExp](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.EndOfFileExp)
+[EndOfFileExp](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.EndOfFileExp)
 &nbsp;
 表示文件结尾的正则表达式。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[LiteralExp](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.LiteralExp)
+[LiteralExp](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.LiteralExp)
 &nbsp;
 表示逐字字符串的正则表达式。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[Regex](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex)
+[Regex](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex)
 &nbsp;
 表示正则表达式。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[RegexCharClass](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.RegexCharClass)
+[RegexCharClass](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.RegexCharClass)
 &nbsp;
 表示正则表达式的字符类。
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[RepeatExp](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.RepeatExp)
+[RepeatExp](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.RepeatExp)
 &nbsp;
 表示重复多次的正则表达式。
 
@@ -62,7 +62,7 @@ Cyjb.Compiler.RegularExpressions 命名空间包含与编译原理中正则表�
 
 ![公共枚举](http://i.msdn.microsoft.com/dynimg/IC134134.gif)
 &nbsp;
-[RegexOptions](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.RegexOptions)
+[RegexOptions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.RegexOptions)
 &nbsp;
 提供用于设置正则表达式选项的枚举值。
 

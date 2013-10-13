@@ -5,11 +5,11 @@
 ## 继承层次结构 ##
 
  - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
- - &nbsp;&nbsp;[Cyjb.Collections.ObjectModel.CollectionBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)<[LexerContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext)>
- - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ObjectModel.KeyedCollectionBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)<[String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf), [LexerContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext)>
- - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Compiler.Lexer.LexerContextCollection](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContextCollection)
+ - &nbsp;&nbsp;[Cyjb.Collections.ObjectModel.CollectionBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)<[LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext)>
+ - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ObjectModel.KeyedCollectionBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)<[String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf), [LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext)>
+ - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Compiler.Lexer.LexerContextCollection](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContextCollection)
 
-**命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)  
+**命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -145,7 +145,7 @@
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[GetKeyForItem](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContextCollection.GetKeyForItem)
+[GetKeyForItem](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContextCollection.GetKeyForItem)
 &nbsp; 
 从指定元素提取键。
 
@@ -221,7 +221,7 @@
 
 **参考**
 
- - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)
+ - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

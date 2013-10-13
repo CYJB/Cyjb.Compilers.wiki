@@ -9,14 +9,14 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Equals(object)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.Equals_Object)
+[Equals(object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.Equals_Object)
 &nbsp; 
-确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext)。
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext)。
 （重写 [ValueType.Equals(object)](http://msdn2.microsoft.com/zh-CN/library/2dts52z7)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Equals(LexerContext)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext.Equals_LexerContext)
+[Equals(LexerContext)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext.Equals_LexerContext)
 &nbsp; 
 指示当前对象是否等于同一类型的另一个对象。
 
@@ -25,8 +25,8 @@
 
 **参考**
 
- - [LexerContext 结构](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerContext)
- - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)
+ - [LexerContext 结构](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext)
+ - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

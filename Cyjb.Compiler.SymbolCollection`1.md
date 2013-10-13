@@ -5,11 +5,11 @@
 ## 继承层次结构 ##
 
  - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
- - &nbsp;&nbsp;[Cyjb.Collections.ObjectModel.CollectionBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)<[T](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.SymbolCollection`1)>
- - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ObjectModel.KeyedCollectionBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)<[String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf), [T](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.SymbolCollection`1)>
- - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Compiler.SymbolCollection](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.SymbolCollection`1)<[T](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.SymbolCollection`1)>
+ - &nbsp;&nbsp;[Cyjb.Collections.ObjectModel.CollectionBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.CollectionBase`1)<[T](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.SymbolCollection`1)>
+ - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Collections.ObjectModel.KeyedCollectionBase](https://github.com/CYJB/Cyjb/wiki/Cyjb.Collections.ObjectModel.KeyedCollectionBase`2)<[String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf), [T](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.SymbolCollection`1)>
+ - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Compiler.SymbolCollection](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.SymbolCollection`1)<[T](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.SymbolCollection`1)>
 
-**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)  
+**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -149,7 +149,7 @@ T : 终结符或非终结符的类型。
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[GetKeyForItem](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.SymbolCollection`1.GetKeyForItem)
+[GetKeyForItem](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.SymbolCollection`1.GetKeyForItem)
 &nbsp; 
 从指定元素提取键。
 
@@ -225,7 +225,7 @@ T : 终结符或非终结符的类型。
 
 **参考**
 
- - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)
+ - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

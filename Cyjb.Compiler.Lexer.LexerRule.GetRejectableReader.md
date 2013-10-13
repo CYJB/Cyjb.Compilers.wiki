@@ -9,14 +9,14 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetRejectableReader(SourceReader)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerRule.GetRejectableReader_SourceReader)
+[GetRejectableReader(SourceReader)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.GetRejectableReader_SourceReader)
 &nbsp; 
 返回指定源文件的允许拒绝的词法单元读取器。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[GetRejectableReader(string)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerRule.GetRejectableReader_String)
+[GetRejectableReader(string)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.GetRejectableReader_String)
 &nbsp; 
 返回指定源文件的允许拒绝的词法单元读取器。
 
@@ -25,8 +25,8 @@
 
 **参考**
 
- - [LexerRule 类](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.LexerRule)
- - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)
+ - [LexerRule 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule)
+ - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

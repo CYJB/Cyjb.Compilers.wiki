@@ -5,9 +5,9 @@
 ## 继承层次结构 ##
 
  - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
- - &nbsp;&nbsp;[Cyjb.Compiler.RegularExpressions.Regex](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex)
+ - &nbsp;&nbsp;[Cyjb.Compiler.RegularExpressions.Regex](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex)
 
-**命名空间：** [Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)  
+**命名空间：** [Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -20,16 +20,16 @@
 
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 &nbsp; 
-[Regex()](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex..ctor)
+[Regex()](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex..ctor)
 &nbsp; 
-初始化 [Regex](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex) 类的新实例。
+初始化 [Regex](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex) 类的新实例。
 
 
 ## 属性 ##
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Length](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Length)
+[Length](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Length)
 &nbsp; 
 获取当前正则表达式匹配的字符串长度。
 
@@ -39,7 +39,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[AnyChar](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.AnyChar_)
+[AnyChar](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.AnyChar_)
 &nbsp; 
 返回表示处换行以外任意字符的正则表达式。
 
@@ -47,14 +47,14 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[AnyChar(bool)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.AnyChar_Boolean)
+[AnyChar(bool)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.AnyChar_Boolean)
 &nbsp; 
 返回表示任意字符的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[BeginningOfLine](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.BeginningOfLine_)
+[BeginningOfLine](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.BeginningOfLine_)
 &nbsp; 
 返回表示当前正则表达式从行的起始位置开始匹配的正则表达式。
 
@@ -62,14 +62,14 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[BeginningOfLine(Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.BeginningOfLine_Regex)
+[BeginningOfLine(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.BeginningOfLine_Regex)
 &nbsp; 
 返回表示行的起始位置的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[BitwiseOr](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.BitwiseOr)
+[BitwiseOr](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.BitwiseOr)
 &nbsp; 
 返回表示当前正则表达式与指定的正则表达式并联的正则表达式。
 
@@ -77,7 +77,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[CharClass(RegexCharClass)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.CharClass_RegexCharClass)
+[CharClass(RegexCharClass)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.CharClass_RegexCharClass)
 &nbsp; 
 返回表示字符类的正则表达式。
 
@@ -85,7 +85,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[CharClass(string)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.CharClass_String)
+[CharClass(string)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.CharClass_String)
 &nbsp; 
 返回表示字符类的正则表达式。
 
@@ -93,7 +93,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[CharClassPattern(string)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.CharClassPattern_String)
+[CharClassPattern(string)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.CharClassPattern_String)
 &nbsp; 
 返回表示字符类的正则表达式。
 
@@ -101,7 +101,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[CharClassPattern(string, RegexOptions)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.CharClassPattern_String,RegexOptions)
+[CharClassPattern(string, RegexOptions)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.CharClassPattern_String,RegexOptions)
 &nbsp; 
 返回表示字符类的正则表达式。
 
@@ -109,14 +109,14 @@
 ![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[CheckRegex](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.CheckRegex)
+[CheckRegex](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.CheckRegex)
 &nbsp; 
 检查正则表达式是否可以被嵌套。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Concat(Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Concat_Regex)
+[Concat(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Concat_Regex)
 &nbsp; 
 返回表示当前正则表达式与指定的正则表达式连接的正则表达式。
 
@@ -124,7 +124,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Concat(Regex, Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Concat_Regex,Regex)
+[Concat(Regex, Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Concat_Regex,Regex)
 &nbsp; 
 返回表示两个正则表达式连接的正则表达式。
 
@@ -132,14 +132,14 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[EndOfFile](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.EndOfFile)
+[EndOfFile](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.EndOfFile)
 &nbsp; 
 返回表示文件结束的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[EndOfLine](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.EndOfLine_)
+[EndOfLine](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.EndOfLine_)
 &nbsp; 
 返回表示当前正则表达式要到达行的结束位置的正则表达式。
 
@@ -147,7 +147,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[EndOfLine(Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.EndOfLine_Regex)
+[EndOfLine(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.EndOfLine_Regex)
 &nbsp; 
 返回表示行的结束位置的正则表达式。
 
@@ -183,7 +183,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Literal](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Literal)
+[Literal](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Literal)
 &nbsp; 
 返回表示字符串的正则表达式。
 
@@ -191,7 +191,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[LiteralIgnoreCase(string)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.LiteralIgnoreCase_String)
+[LiteralIgnoreCase(string)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.LiteralIgnoreCase_String)
 &nbsp; 
 返回表示不区分大小写的字符串的正则表达式。
 
@@ -199,7 +199,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[LiteralIgnoreCase(string, CultureInfo)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.LiteralIgnoreCase_String,CultureInfo)
+[LiteralIgnoreCase(string, CultureInfo)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.LiteralIgnoreCase_String,CultureInfo)
 &nbsp; 
 返回表示不区分大小写的字符串的正则表达式。
 
@@ -207,7 +207,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[LiteralIgnoreCase(string, bool)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.LiteralIgnoreCase_String,Boolean)
+[LiteralIgnoreCase(string, bool)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.LiteralIgnoreCase_String,Boolean)
 &nbsp; 
 返回表示不区分大小写的字符串的正则表达式。
 
@@ -221,7 +221,7 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Optional](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Optional_)
+[Optional](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Optional_)
 &nbsp; 
 返回表示当前正则表达式可选的正则表达式。
 
@@ -229,7 +229,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Optional(Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Optional_Regex)
+[Optional(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Optional_Regex)
 &nbsp; 
 返回表示可选的正则表达式。
 
@@ -237,7 +237,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Parse(SourceReader)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Parse_SourceReader)
+[Parse(SourceReader)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Parse_SourceReader)
 &nbsp; 
 根据给定的源文件读取器解析正则表达式。
 
@@ -245,7 +245,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Parse(SourceReader, IDictionary&lt;string, Regex&gt;)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Parse_SourceReader,IDictionary{String,Regex})
+[Parse(SourceReader, IDictionary&lt;string, Regex&gt;)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Parse_SourceReader,IDictionary{String,Regex})
 &nbsp; 
 根据给定的源文件读取器解析正则表达式。
 
@@ -253,7 +253,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Parse(SourceReader, RegexOptions)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Parse_SourceReader,RegexOptions)
+[Parse(SourceReader, RegexOptions)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Parse_SourceReader,RegexOptions)
 &nbsp; 
 根据给定的源文件读取器解析正则表达式。
 
@@ -261,7 +261,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Parse(SourceReader, RegexOptions, IDictionary&lt;string, Regex&gt;)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Parse_SourceReader,RegexOptions,IDictionary{String,Regex})
+[Parse(SourceReader, RegexOptions, IDictionary&lt;string, Regex&gt;)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Parse_SourceReader,RegexOptions,IDictionary{String,Regex})
 &nbsp; 
 根据给定的源文件读取器解析正则表达式。
 
@@ -269,7 +269,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Parse(string)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Parse_String)
+[Parse(string)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Parse_String)
 &nbsp; 
 根据给定的字符串解析正则表达式。
 
@@ -277,7 +277,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Parse(string, IDictionary&lt;string, Regex&gt;)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Parse_String,IDictionary{String,Regex})
+[Parse(string, IDictionary&lt;string, Regex&gt;)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Parse_String,IDictionary{String,Regex})
 &nbsp; 
 根据给定的字符串解析正则表达式。
 
@@ -285,7 +285,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Parse(string, RegexOptions)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Parse_String,RegexOptions)
+[Parse(string, RegexOptions)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Parse_String,RegexOptions)
 &nbsp; 
 根据给定的字符串解析正则表达式。
 
@@ -293,14 +293,14 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Parse(string, RegexOptions, IDictionary&lt;string, Regex&gt;)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Parse_String,RegexOptions,IDictionary{String,Regex})
+[Parse(string, RegexOptions, IDictionary&lt;string, Regex&gt;)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Parse_String,RegexOptions,IDictionary{String,Regex})
 &nbsp; 
 根据给定的字符串解析正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Positive](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Positive_)
+[Positive](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Positive_)
 &nbsp; 
 返回表示当前正则表达式的正闭包的正则表达式。
 
@@ -308,7 +308,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Positive(Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Positive_Regex)
+[Positive(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Positive_Regex)
 &nbsp; 
 返回表示正闭包的正则表达式。
 
@@ -316,7 +316,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Repeat(Regex, int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Repeat_Regex,Int32)
+[Repeat(Regex, int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Repeat_Regex,Int32)
 &nbsp; 
 返回表示重复多次的正则表达式。
 
@@ -324,21 +324,21 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Repeat(Regex, int, int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Repeat_Regex,Int32,Int32)
+[Repeat(Regex, int, int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Repeat_Regex,Int32,Int32)
 &nbsp; 
 返回表示重复多次的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Repeat(int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Repeat_Int32)
+[Repeat(int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Repeat_Int32)
 &nbsp; 
 返回表示当前正则表达式重复多次的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Repeat(int, int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Repeat_Int32,Int32)
+[Repeat(int, int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Repeat_Int32,Int32)
 &nbsp; 
 返回表示当前正则表达式重复多次的正则表达式。
 
@@ -346,14 +346,14 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[RepeatMaxTimes(Regex, int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.RepeatMaxTimes_Regex,Int32)
+[RepeatMaxTimes(Regex, int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.RepeatMaxTimes_Regex,Int32)
 &nbsp; 
 返回表示至多重复 *maxTimes* 次的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[RepeatMaxTimes(int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.RepeatMaxTimes_Int32)
+[RepeatMaxTimes(int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.RepeatMaxTimes_Int32)
 &nbsp; 
 返回表示当前正则表达式至多重复 *maxTimes* 次的正则表达式。
 
@@ -361,21 +361,21 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[RepeatMinTimes(Regex, int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.RepeatMinTimes_Regex,Int32)
+[RepeatMinTimes(Regex, int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.RepeatMinTimes_Regex,Int32)
 &nbsp; 
 返回表示至少重复 *minTimes* 次的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[RepeatMinTimes(int)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.RepeatMinTimes_Int32)
+[RepeatMinTimes(int)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.RepeatMinTimes_Int32)
 &nbsp; 
 返回表示当前正则表达式至少重复 *minTimes* 次的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Star](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Star_)
+[Star](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Star_)
 &nbsp; 
 返回表示当前正则表达式的 Kleene 闭包的正则表达式。
 
@@ -383,7 +383,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Star(Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Star_Regex)
+[Star(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Star_Regex)
 &nbsp; 
 返回表示 Kleene 闭包的正则表达式。
 
@@ -391,7 +391,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Symbol](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Symbol)
+[Symbol](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Symbol)
 &nbsp; 
 返回表示单个字符的正则表达式。
 
@@ -399,7 +399,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[SymbolIgnoreCase(Char)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char)
+[SymbolIgnoreCase(Char)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char)
 &nbsp; 
 返回表示单个不区分大小写的字符的正则表达式。
 
@@ -407,7 +407,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[SymbolIgnoreCase(Char, CultureInfo)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char,CultureInfo)
+[SymbolIgnoreCase(Char, CultureInfo)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char,CultureInfo)
 &nbsp; 
 返回表示单个不区分大小写的字符的正则表达式。
 
@@ -415,7 +415,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[SymbolIgnoreCase(Char, bool)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char,Boolean)
+[SymbolIgnoreCase(Char, bool)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char,Boolean)
 &nbsp; 
 返回表示单个不区分大小写的字符的正则表达式。
 
@@ -429,7 +429,7 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Trailing(Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Trailing_Regex)
+[Trailing(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Trailing_Regex)
 &nbsp; 
 返回表示当前正则表达式要向前看指定内容的正则表达式。
 
@@ -437,14 +437,14 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Trailing(Regex, Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Trailing_Regex,Regex)
+[Trailing(Regex, Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Trailing_Regex,Regex)
 &nbsp; 
 返回表示向前看的正则表达式。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Union(Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Union_Regex)
+[Union(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Union_Regex)
 &nbsp; 
 返回表示当前正则表达式与指定的正则表达式并联的正则表达式。
 
@@ -452,7 +452,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[Union(Regex, Regex)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.Union_Regex,Regex)
+[Union(Regex, Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.Union_Regex,Regex)
 &nbsp; 
 返回表示两个正则表达式并联的正则表达式。
 
@@ -462,7 +462,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[BitwiseOr](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.op_BitwiseOr)
+[BitwiseOr](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.op_BitwiseOr)
 &nbsp; 
 正则表达式的或运算符重载，表示正则表达式的并联。
 
@@ -471,7 +471,7 @@
 
 **参考**
 
- - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)
+ - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

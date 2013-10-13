@@ -5,9 +5,9 @@
 ## 继承层次结构 ##
 
  - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
- - &nbsp;&nbsp;[Cyjb.Compiler.Lexer.ReaderController](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController)
+ - &nbsp;&nbsp;[Cyjb.Compiler.Lexer.ReaderController](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController)
 
-**命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)  
+**命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -20,35 +20,35 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Context](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Context)
+[Context](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Context)
 &nbsp; 
 获取当前的上下文标签。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Id](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Id)
+[Id](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Id)
 &nbsp; 
 获取词法单元的标识符。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Source](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Source)
+[Source](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Source)
 &nbsp; 
 获取要扫描的源文件。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Text](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Text)
+[Text](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Text)
 &nbsp; 
 获取词法单元的文本。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Value](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Value)
+[Value](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Value)
 &nbsp; 
 获取词法单元的值。
 
@@ -57,28 +57,28 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Accept](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Accept_)
+[Accept](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Accept_)
 &nbsp; 
 接受当前的匹配。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Accept(object)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Accept_Object)
+[Accept(object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Accept_Object)
 &nbsp; 
 接受给定的匹配。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Accept(string, string, object)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Accept_String,String,Object)
+[Accept(string, string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Accept_String,String,Object)
 &nbsp; 
 接受给定的匹配。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[BeginContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.BeginContext)
+[BeginContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.BeginContext)
 &nbsp; 
 将指定标签的上下文设置为当前的上下文。
 
@@ -120,28 +120,28 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[More](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.More)
+[More](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.More)
 &nbsp; 
 在下次匹配成功时，不替换当前的文本，而是把新的匹配追加在后面。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[PopContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.PopContext)
+[PopContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.PopContext)
 &nbsp; 
 弹出堆栈顶的上下文，并把它设置为当前的上下文。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[PushContext](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.PushContext)
+[PushContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.PushContext)
 &nbsp; 
 将当前上下文压入堆栈，并将上下文设置为指定的值。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Reject](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer.ReaderController.Reject)
+[Reject](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Reject)
 &nbsp; 
 拒绝当前的匹配，并尝试寻找下一个匹配。如果找不到下一个匹配，则会返回错误。
 
@@ -157,7 +157,7 @@
 
 **参考**
 
- - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)
+ - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

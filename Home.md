@@ -15,15 +15,15 @@ C# 词法分析器系列博文
 
 # 命名空间 #
 
-[Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)
+[Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 &nbsp;
 Cyjb.Compiler 命名空间包含与编译原理相关的类。
 
-[Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)
+[Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
 &nbsp;
 Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构建词法分析器。
 
-[Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)
+[Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)
 &nbsp;
 Cyjb.Compiler.RegularExpressions 命名空间包含与编译原理中正则表达式相关的类，可以用于表示词法。
 

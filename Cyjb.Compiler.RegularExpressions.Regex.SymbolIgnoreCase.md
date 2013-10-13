@@ -10,7 +10,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[SymbolIgnoreCase(Char)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char)
+[SymbolIgnoreCase(Char)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char)
 &nbsp; 
 返回表示单个不区分大小写的字符的正则表达式。
 
@@ -18,7 +18,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[SymbolIgnoreCase(Char, CultureInfo)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char,CultureInfo)
+[SymbolIgnoreCase(Char, CultureInfo)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char,CultureInfo)
 &nbsp; 
 返回表示单个不区分大小写的字符的正则表达式。
 
@@ -26,7 +26,7 @@
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 ![静态成员](http://i.msdn.microsoft.com/dynimg/IC130242.gif)
 &nbsp; 
-[SymbolIgnoreCase(Char, bool)](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char,Boolean)
+[SymbolIgnoreCase(Char, bool)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex.SymbolIgnoreCase_Char,Boolean)
 &nbsp; 
 返回表示单个不区分大小写的字符的正则表达式。
 
@@ -35,8 +35,8 @@
 
 **参考**
 
- - [Regex 类](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.Regex)
- - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)
+ - [Regex 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex)
+ - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -2,7 +2,7 @@
 
 定义使用默认接受动作的终结符。
 
-**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)  
+**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -22,9 +22,9 @@
 
 **参考**
 
- - [DefineSymbol 重载](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Grammar.DefineSymbol)
- - [Grammar 类](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Grammar)
- - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)
+ - [DefineSymbol 重载](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.DefineSymbol)
+ - [Grammar 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar)
+ - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

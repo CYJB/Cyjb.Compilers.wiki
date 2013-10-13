@@ -5,10 +5,10 @@
 ## 继承层次结构 ##
 
  - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
- - &nbsp;&nbsp;[Cyjb.Compiler.Symbol](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Symbol)
- - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Compiler.TerminalSymbol](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.TerminalSymbol)
+ - &nbsp;&nbsp;[Cyjb.Compiler.Symbol](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Symbol)
+ - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Compiler.TerminalSymbol](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.TerminalSymbol)
 
-**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)  
+**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
@@ -21,28 +21,28 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Action](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.TerminalSymbol.Action)
+[Action](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.TerminalSymbol.Action)
 &nbsp; 
 获取或设置当前终结符的动作。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Context](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.TerminalSymbol.Context)
+[Context](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.TerminalSymbol.Context)
 &nbsp; 
 获取定义当前终结符的上下文。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Id](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Symbol.Id)
+[Id](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Symbol.Id)
 &nbsp; 
 获取当前符号的标识符。
-（继承自 [Symbol](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Symbol)）
+（继承自 [Symbol](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Symbol)）
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[RegularExpression](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.TerminalSymbol.RegularExpression)
+[RegularExpression](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.TerminalSymbol.RegularExpression)
 &nbsp; 
 获取当前终结符对应的正则表达式。
 
@@ -86,7 +86,7 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[ToString](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.TerminalSymbol.ToString)
+[ToString](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.TerminalSymbol.ToString)
 &nbsp; 
 返回当前对象的字符串表示形式。
 （重写 [Object.ToString()](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)）
@@ -95,7 +95,7 @@
 
 **参考**
 
- - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)
+ - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
