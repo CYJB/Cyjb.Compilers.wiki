@@ -1,0 +1,25 @@
+﻿# LiteralExp.IgnoreCase 属性 #
+
+获取是否忽略大小写。
+
+**命名空间：** [Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)  
+**程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
+
+## 语法 ##
+
+	public bool IgnoreCase { get; }
+
+**属性值**
+
+类型：[System.Boolean](http://msdn2.microsoft.com/zh-CN/library/a28wyd50)  
+如果忽略字符串大小写，则为 ``true``；否则为 ``false``。
+
+## 请参见 ##
+
+**参考**
+
+ - [LiteralExp 类](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions.LiteralExp)
+ - [Cyjb.Compiler.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)
+
+***
+[Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
