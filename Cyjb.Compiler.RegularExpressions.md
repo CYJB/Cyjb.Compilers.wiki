@@ -1,6 +1,6 @@
 ﻿# Cyjb.Compiler.RegularExpressions 命名空间 #
 
-
+Cyjb.Compiler.RegularExpressions 命名空间包含与编译原理中正则表达式相关的类，可以用于表示词法。
 
 ## 类 ##
 

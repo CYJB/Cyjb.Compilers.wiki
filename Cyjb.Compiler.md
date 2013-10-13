@@ -1,6 +1,6 @@
 ﻿# Cyjb.Compiler 命名空间 #
 
-
+Cyjb.Compiler 命名空间包含与编译原理相关的类。
 
 ## 类 ##
 

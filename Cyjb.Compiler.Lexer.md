@@ -1,6 +1,6 @@
 ﻿# Cyjb.Compiler.Lexer 命名空间 #
 
-
+Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构建词法分析器。
 
 ## 类 ##
 

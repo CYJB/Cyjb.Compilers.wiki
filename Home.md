@@ -12,13 +12,20 @@ C# 词法分析器系列博文
  - [C# 词法分析器（四）构造 NFA](http://www.cnblogs.com/cyjb/archive/p/LexerNfa.html)
  - [C# 词法分析器（五）转换 DFA](http://www.cnblogs.com/cyjb/archive/p/LexerDfa.html)
  - [C# 词法分析器（六）构造词法分析器](http://www.cnblogs.com/cyjb/archive/p/LexerLexer.html)
+
 # 命名空间 #
 
 [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler)
+&nbsp;
+Cyjb.Compiler 命名空间包含与编译原理相关的类。
 
 [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.Lexer)
+&nbsp;
+Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构建词法分析器。
 
 [Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/Cyjb.Compiler.RegularExpressions)
+&nbsp;
+Cyjb.Compiler.RegularExpressions 命名空间包含与编译原理中正则表达式相关的类，可以用于表示词法。
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
