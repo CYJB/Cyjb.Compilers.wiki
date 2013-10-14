@@ -1,6 +1,6 @@
 ﻿# LexerRule.SymbolCount 属性 #
 
-获取定义了的终结符的数量。
+获取词法分析器中定义的终结符数量。
 
 **命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
@@ -12,7 +12,7 @@
 **属性值**
 
 类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
-定义了的终结符的数量。
+词法分析器中定义的终结符数量。
 
 ## 请参见 ##
 

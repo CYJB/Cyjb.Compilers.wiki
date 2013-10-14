@@ -1,4 +1,4 @@
-﻿# ReaderController.Accept 方法 (string, string, object) #
+﻿# ReaderController.Accept 方法 (string, object) #
 
 接受给定的匹配。
 
@@ -8,17 +8,12 @@
 ## 语法 ##
 
 	public void Accept (
-		string id,
 		string text,
 		object value
 	)
 
 
 **参数**
-
-*id*  
-&nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-&nbsp;&nbsp;词法单元的标识符。
 
 *text*  
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  

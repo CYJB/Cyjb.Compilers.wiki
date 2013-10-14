@@ -21,13 +21,6 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Actions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.Actions)
-&nbsp; 
-获取终结符对应的动作。
-
-
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
 [CharClass](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.CharClass)
 &nbsp; 
 获取字符类的数据。
@@ -37,7 +30,14 @@
 &nbsp; 
 [CharClassCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.CharClassCount)
 &nbsp; 
-获取 DFA 中的字符类数。
+获取词法分析器使用的字符类数量。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[ContextCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.ContextCount)
+&nbsp; 
+获取词法分析器中定义的上下文数量。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -49,13 +49,6 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Count](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.Count)
-&nbsp; 
-获取 DFA 中的状态数。
-
-
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
 [EofActions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.EofActions)
 &nbsp; 
 获取 EOF 动作。
@@ -63,30 +56,30 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
+[StateCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.StateCount)
+&nbsp; 
+获取词法分析器的 DFA 状态数量。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[States](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.States)
+&nbsp; 
+获取词法分析器的 DFA 状态列表。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
 [SymbolCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.SymbolCount)
 &nbsp; 
-获取定义了的终结符的数量。
+获取词法分析器中定义的终结符数量。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[SymbolIndex](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.SymbolIndex)
+[Symbols](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.Symbols)
 &nbsp; 
-获取 DFA 状态对应的终结符索引。
-
-
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
-[TokenIds](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.TokenIds)
-&nbsp; 
-获取词法单元的标识符列表。
-
-
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
-[Trailing](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.Trailing)
-&nbsp; 
-获取向前看符号的信息。
+获取词法分析器的终结符列表。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -139,13 +132,6 @@
 &nbsp; 
 返回表示当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的 [String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[Transitions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.Transitions)
-&nbsp; 
-返回 DFA 中指定状态在指定字符类上的转移。
-
 
 ## 字段 ##
 

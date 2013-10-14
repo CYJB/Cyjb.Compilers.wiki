@@ -88,13 +88,6 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[DefineSymbol(Regex)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.DefineSymbol_Regex)
-&nbsp; 
-定义一个使用默认接受动作的终结符。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
 [DefineSymbol(Regex, Action&lt;ReaderController&gt;)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.DefineSymbol_Regex,Action{ReaderController})
 &nbsp; 
 定义具有指定正则表达式和动作的终结符。
@@ -105,20 +98,6 @@
 [DefineSymbol(Regex, Action&lt;ReaderController&gt;, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.DefineSymbol_Regex,Action{ReaderController},IEnumerable{String})
 &nbsp; 
 在指定上下文中定义具有指定正则表达式和动作的终结符。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[DefineSymbol(Regex, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.DefineSymbol_Regex,IEnumerable{String})
-&nbsp; 
-在指定上下文中定义使用默认接受动作的终结符。
-
-
-![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
-&nbsp; 
-[DefineSymbol(string)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.DefineSymbol_String)
-&nbsp; 
-定义使用默认接受动作的终结符。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

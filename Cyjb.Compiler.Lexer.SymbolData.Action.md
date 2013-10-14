@@ -1,24 +1,24 @@
-﻿# LexerRule.Count 属性 #
+﻿# SymbolData.Action 属性 #
 
-获取 DFA 中的状态数。
+获取终结符的动作。
 
 **命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
 
-	public int Count { get; }
+	public Action<ReaderController> Action { get; }
 
 **属性值**
 
-类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
-DFA 中的状态数。
+类型：[System.Action](http://msdn2.microsoft.com/zh-CN/library/018hxwa8)<[ReaderController](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController)>  
+终结符的动作。
 
 ## 请参见 ##
 
 **参考**
 
- - [LexerRule 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule)
+ - [SymbolData 结构](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.SymbolData)
  - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
 
 ***

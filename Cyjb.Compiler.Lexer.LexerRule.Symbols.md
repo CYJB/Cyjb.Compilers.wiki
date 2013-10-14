@@ -1,18 +1,18 @@
-﻿# LexerRule.Actions 属性 #
+﻿# LexerRule.Symbols 属性 #
 
-获取终结符对应的动作。
+获取词法分析器的终结符列表。
 
 **命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
 
-	public IList<Action<ReaderController>> Actions { get; }
+	public IList<SymbolData> Symbols { get; }
 
 **属性值**
 
-类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[Action](http://msdn2.microsoft.com/zh-CN/library/018hxwa8)<[ReaderController](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController)>>  
-终结符对应的动作，其长度与定义的终结符的数量 [SymbolCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.SymbolCount) 相同。
+类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[SymbolData](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.SymbolData)>  
+词法分析器的终结符列表，其长度与词法分析器中定义的终结符数量 [SymbolCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.SymbolCount) 相同。
 
 ## 请参见 ##
 

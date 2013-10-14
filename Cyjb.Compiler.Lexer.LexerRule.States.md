@@ -1,18 +1,18 @@
-﻿# LexerRule.TokenIds 属性 #
+﻿# LexerRule.States 属性 #
 
-获取词法单元的标识符列表。
+获取词法分析器的 DFA 状态列表。
 
 **命名空间：** [Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
 
-	public IList<string> TokenIds { get; }
+	public IList<StateData> States { get; }
 
 **属性值**
 
-类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)>  
-词法单元的标识符列表，其长度与终结符的数量 [SymbolCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.SymbolCount) 相同。
+类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[StateData](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.StateData)>  
+词法分析器的 DFA 状态列表，其长度与词法分析器中定义的 DFA 状态数量 [StateCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.StateCount) 相同。
 
 ## 请参见 ##
 

@@ -71,7 +71,7 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Accept(string, string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Accept_String,String,Object)
+[Accept(string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Accept_String,Object)
 &nbsp; 
 接受给定的匹配。
 
