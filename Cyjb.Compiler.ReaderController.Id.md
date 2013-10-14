@@ -1,24 +1,24 @@
-﻿# TerminalSymbol.RegularExpression 属性 #
+﻿# ReaderController.Id 属性 #
 
-获取当前终结符对应的正则表达式。
+获取词法单元的标识符。
 
 **命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
 
-	public Regex RegularExpression { get; set; }
+	public string Id { get; set; }
 
 **属性值**
 
-类型：[Cyjb.Compiler.RegularExpressions.Regex](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions.Regex)  
-当前终结符对应的正则表达式。
+类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
+词法单元的标识符。
 
 ## 请参见 ##
 
 **参考**
 
- - [TerminalSymbol 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.TerminalSymbol)
+ - [ReaderController 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController)
  - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***

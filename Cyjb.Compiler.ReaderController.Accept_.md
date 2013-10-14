@@ -1,24 +1,21 @@
-﻿# Symbol.Id 属性 #
+﻿# ReaderController.Accept 方法 #
 
-获取当前符号的标识符。
+接受当前的匹配。
 
 **命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
 
-	public string Id { get; set; }
+	public void Accept ()
 
-**属性值**
-
-类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-当前符号的标识符。
 
 ## 请参见 ##
 
 **参考**
 
- - [Symbol 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Symbol)
+ - [Accept 重载](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController.Accept)
+ - [ReaderController 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController)
  - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***

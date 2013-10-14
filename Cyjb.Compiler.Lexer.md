@@ -6,29 +6,11 @@ Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[LexerContextCollection](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContextCollection)
-&nbsp;
-表示词法分析器上下文的集合。
-
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
 [LexerRule](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule)
 &nbsp;
 表示词法分析器的规则。
 
-![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
-&nbsp;
-[ReaderController](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController)
-&nbsp;
-表示词法单元读取器的控制器。
-
 ## 结构 ##
-
-![公共结构](http://i.msdn.microsoft.com/dynimg/IC36774.gif)
-&nbsp;
-[LexerContext](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContext)
-&nbsp;
-表示词法分析器的上下文。
 
 ![公共结构](http://i.msdn.microsoft.com/dynimg/IC36774.gif)
 &nbsp;
@@ -43,12 +25,6 @@ Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类
 表示词法分析中终结符的数据。
 
 ## 枚举 ##
-
-![公共枚举](http://i.msdn.microsoft.com/dynimg/IC134134.gif)
-&nbsp;
-[LexerContextType](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerContextType)
-&nbsp;
-词法分析器上下文的类型。
 
 ![公共枚举](http://i.msdn.microsoft.com/dynimg/IC134134.gif)
 &nbsp;

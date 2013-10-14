@@ -9,21 +9,21 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Accept](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Accept_)
+[Accept](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController.Accept_)
 &nbsp; 
 接受当前的匹配。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Accept(object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Accept_Object)
+[Accept(object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController.Accept_Object)
 &nbsp; 
 接受给定的匹配。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[Accept(string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController.Accept_String,Object)
+[Accept(string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController.Accept_String,Object)
 &nbsp; 
 接受给定的匹配。
 
@@ -32,8 +32,8 @@
 
 **参考**
 
- - [ReaderController 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController)
- - [Cyjb.Compiler.Lexer 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
+ - [ReaderController 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController)
+ - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***
 [Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

@@ -26,7 +26,7 @@
 &nbsp;&nbsp;终结符对应的正则表达式。
 
 *action*  
-&nbsp;&nbsp;类型：[System.Action](http://msdn2.microsoft.com/zh-CN/library/018hxwa8)<[ReaderController](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.ReaderController)>  
+&nbsp;&nbsp;类型：[System.Action](http://msdn2.microsoft.com/zh-CN/library/018hxwa8)<[ReaderController](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController)>  
 &nbsp;&nbsp;终结符的动作。
 
 *contexts*  

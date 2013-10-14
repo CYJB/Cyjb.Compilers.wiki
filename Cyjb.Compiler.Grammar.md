@@ -12,7 +12,6 @@
 
 ## 语法 ##
 
-	[Serializable]
 	public sealed class Grammar
 
 **Grammar** 类公开以下成员。
@@ -30,30 +29,9 @@
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
-[Contexts](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.Contexts)
-&nbsp; 
-获取词法分析器上下文列表。
-
-
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
 [LexerRule](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.LexerRule)
 &nbsp; 
 获取识别当前语法规则的词法分析器规则。
-
-
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
-[Regexs](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.Regexs)
-&nbsp; 
-获取定义的正则表达式的字典。
-
-
-![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
-&nbsp; 
-[TerminalSymbols](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Grammar.TerminalSymbols)
-&nbsp; 
-获取定义的终结符号的集合。
 
 
 ## 方法 ##

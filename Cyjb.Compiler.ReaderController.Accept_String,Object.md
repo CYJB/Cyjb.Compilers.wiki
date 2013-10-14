@@ -1,33 +1,34 @@
-﻿# SymbolCollection&lt;T&gt;.GetKeyForItem 方法 #
+﻿# ReaderController.Accept 方法 (string, object) #
 
-从指定元素提取键。
+接受给定的匹配。
 
 **命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
 
-	protected string GetKeyForItem (
-		T item
+	public void Accept (
+		string text,
+		object value
 	)
 
 
 **参数**
 
-*item*  
-&nbsp;&nbsp;类型：[T](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.SymbolCollection`1)  
-&nbsp;&nbsp;从中提取键的元素。
-
-**返回值**  
-
+*text*  
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-&nbsp;&nbsp;指定元素的键。
+&nbsp;&nbsp;文本。
+
+*value*  
+&nbsp;&nbsp;类型：[System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)  
+&nbsp;&nbsp;用户数据。
 
 ## 请参见 ##
 
 **参考**
 
- - [SymbolCollection&lt;T&gt; 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.SymbolCollection`1)
+ - [Accept 重载](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController.Accept)
+ - [ReaderController 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController)
  - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***

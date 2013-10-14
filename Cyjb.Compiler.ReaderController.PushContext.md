@@ -1,25 +1,28 @@
-﻿# TerminalSymbol.ToString 方法 #
+﻿# ReaderController.PushContext 方法 #
 
-返回当前对象的字符串表示形式。
+将当前上下文压入堆栈，并将上下文设置为指定的值。
 
 **命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
 
 ## 语法 ##
 
-	public string ToString ()
+	public void PushContext (
+		string label
+	)
 
 
-**返回值**  
+**参数**
 
+*label*  
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-&nbsp;&nbsp;当前对象的字符串表示形式。
+&nbsp;&nbsp;要设置的上下文的标签。
 
 ## 请参见 ##
 
 **参考**
 
- - [TerminalSymbol 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.TerminalSymbol)
+ - [ReaderController 类](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController)
  - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
 
 ***
