@@ -1,0 +1,31 @@
+﻿# AssociativeType 枚举 #
+
+表示终结符结合性的类型。
+
+**命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
+**程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
+
+## 语法 ##
+
+	public enum AssociativeType
+
+## 成员 ##
+
+ - NonAssociate
+&nbsp;
+非结合的。
+ - Left
+&nbsp;
+左结合的。
+ - Right
+&nbsp;
+右结合的。
+
+## 请参见 ##
+
+**参考**
+
+ - [Cyjb.Compiler 命名空间](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
+
+***
+[Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

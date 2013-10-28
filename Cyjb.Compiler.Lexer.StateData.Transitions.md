@@ -12,7 +12,7 @@
 **属性值**
 
 类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)>  
-其长度与词法分析器使用的字符类数量 [CharClassCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.CharClassCount) 相同。
+其长度与词法分析器使用的字符类数量 [CharClassCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule`1.CharClassCount) 相同。使用 ``-1`` 表示空转移。
 
 ## 请参见 ##
 

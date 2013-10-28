@@ -12,7 +12,7 @@
 **属性值**
 
 类型：[System.Collections.Generic.IList](http://msdn2.microsoft.com/zh-CN/library/5y536ey6)<[Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)>  
-使用大于零，小于终结符数量 [SymbolCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule.SymbolCount) 的数表示终结符索引，使用 [MaxValue](http://msdn2.microsoft.com/zh-CN/library/92chhbf3) - index 表示向前看符号的头节点。
+使用大于零，小于终结符数量 [SymbolCount](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule`1.SymbolCount) 的数表示终结符索引，使用 [MaxValue](http://msdn2.microsoft.com/zh-CN/library/92chhbf3) - index 表示向前看符号的头节点。
 
 ## 请参见 ##
 

@@ -23,6 +23,10 @@ Cyjb.Compiler 命名空间包含与语法规则定义，以及获取词法分析
 &nbsp;
 Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构造词法分析器。
 
+[Cyjb.Compiler.Parser](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Parser)
+&nbsp;
+Cyjb.Compiler.Parser 命名空间包含与编译原理中语法分析相关的类，可以用于构造语法分析器。
+
 [Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)
 &nbsp;
 Cyjb.Compiler.RegularExpressions 命名空间包含与编译原理中正则表达式相关的类，可以用于表示词法。

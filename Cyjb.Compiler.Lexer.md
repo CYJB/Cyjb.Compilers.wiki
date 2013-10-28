@@ -6,7 +6,7 @@ Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类
 
 ![公共类](http://i.msdn.microsoft.com/dynimg/IC29808.gif)
 &nbsp;
-[LexerRule](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule)
+[LexerRule&lt;T&gt;](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.LexerRule`1)
 &nbsp;
 表示词法分析器的规则。
 
@@ -20,7 +20,7 @@ Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类
 
 ![公共结构](http://i.msdn.microsoft.com/dynimg/IC36774.gif)
 &nbsp;
-[SymbolData](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.SymbolData)
+[SymbolData&lt;T&gt;](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer.SymbolData`1)
 &nbsp;
 表示词法分析中终结符的数据。
 

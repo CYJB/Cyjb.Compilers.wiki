@@ -469,7 +469,7 @@
 
 ## 备注 ##
 
-这里的正则表达式，与 [.NET Framework 正则表达式](http://msdn.microsoft.com/ZH-CN/library/vstudio/hs600312(v=vs.110).aspx)不同，它是专门用于定义词法的。更多信息请参考我的系列博文 [《C# 词法分析器（三）正则表达式》](http://www.cnblogs.com/cyjb/archive/p/LexerRegex.html)。
+这里的正则表达式，与 [.NET Framework 正则表达式](http://msdn.microsoft.com/ZH-CN/library/vstudio/hs600312.aspx)不同，它是专门用于定义词法的。更多信息请参考我的系列博文 [《C# 词法分析器（三）正则表达式》](http://www.cnblogs.com/cyjb/archive/p/LexerRegex.html)。
 
 ## 请参见 ##
 
