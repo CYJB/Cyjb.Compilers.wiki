@@ -1,6 +1,6 @@
 ﻿# ReaderController&lt;T&gt;.Accept 方法 (string, object) #
 
-接受给定的匹配。
+接受当前的匹配，使用指定的文本和用户数据。
 
 **命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
@@ -17,7 +17,7 @@
 
 *text*  
 &nbsp;&nbsp;类型：[System.String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)  
-&nbsp;&nbsp;文本。
+&nbsp;&nbsp;匹配的文本。
 
 *value*  
 &nbsp;&nbsp;类型：[System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)  

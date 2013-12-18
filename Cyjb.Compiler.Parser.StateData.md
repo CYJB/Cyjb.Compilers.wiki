@@ -28,6 +28,13 @@
 获取 LR 语法分析表的转移。
 
 
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[OriginRules](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Parser.StateData.OriginRules)
+&nbsp; 
+获取 LR 语法分析器状态包含的原始规则。
+
+
 ## 方法 ##
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -48,7 +55,7 @@
 &nbsp; 
 [Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+允许对象在“垃圾回收”回收之前尝试释放资源并执行其他清理操作。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)

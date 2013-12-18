@@ -1,6 +1,6 @@
 ﻿# ParserConflict.Choice 属性 #
 
-获取被选择的冲突项。
+获取默认被选择的冲突项。
 
 **命名空间：** [Cyjb.Compiler.Parser](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Parser)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）
@@ -12,7 +12,7 @@
 **属性值**
 
 类型：[System.Int32](http://msdn2.microsoft.com/zh-CN/library/td2s409d)  
-被选择的冲突项。
+默认被选择的冲突项。
 
 ## 请参见 ##
 

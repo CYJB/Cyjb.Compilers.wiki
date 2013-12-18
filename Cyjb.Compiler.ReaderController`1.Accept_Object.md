@@ -1,6 +1,6 @@
 ﻿# ReaderController&lt;T&gt;.Accept 方法 (object) #
 
-接受给定的匹配。
+接受当前的匹配，使用指定的用户数据。
 
 **命名空间：** [Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)  
 **程序集：**Cyjb.Compiler（在 Cyjb.Compiler.dll 中）

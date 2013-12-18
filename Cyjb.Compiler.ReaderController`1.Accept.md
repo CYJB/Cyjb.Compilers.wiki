@@ -16,16 +16,37 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
+[Accept(T)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_T)
+&nbsp; 
+接受当前的匹配，使用指定的标识符。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Accept(T, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_T,Object)
+&nbsp; 
+接受当前的匹配，使用指定的标识符和用户数据。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Accept(T, string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_T,String,Object)
+&nbsp; 
+接受当前的匹配，使用指定的标识符、文本和用户数据。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
 [Accept(object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_Object)
 &nbsp; 
-接受给定的匹配。
+接受当前的匹配，使用指定的用户数据。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Accept(string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_String,Object)
 &nbsp; 
-接受给定的匹配。
+接受当前的匹配，使用指定的文本和用户数据。
 
 
 ## 请参见 ##

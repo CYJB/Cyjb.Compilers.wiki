@@ -68,16 +68,37 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
+[Accept(T)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_T)
+&nbsp; 
+接受当前的匹配，使用指定的标识符。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Accept(T, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_T,Object)
+&nbsp; 
+接受当前的匹配，使用指定的标识符和用户数据。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Accept(T, string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_T,String,Object)
+&nbsp; 
+接受当前的匹配，使用指定的标识符、文本和用户数据。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
 [Accept(object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_Object)
 &nbsp; 
-接受给定的匹配。
+接受当前的匹配，使用指定的用户数据。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
 [Accept(string, object)](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.ReaderController`1.Accept_String,Object)
 &nbsp; 
-接受给定的匹配。
+接受当前的匹配，使用指定的文本和用户数据。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -98,7 +119,7 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 &nbsp; 
 [Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+允许对象在“垃圾回收”回收之前尝试释放资源并执行其他清理操作。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -154,7 +175,7 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 &nbsp; 
 [ToString](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)
 &nbsp; 
-返回表示当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的 [String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)。
+返回表示当前对象的字符串。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ## 请参见 ##

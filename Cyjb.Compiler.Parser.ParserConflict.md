@@ -14,6 +14,7 @@
 
 ## 语法 ##
 
+	[Serializable]
 	public class ParserConflict : ReadOnlyList<ParserConflictItem>, 
 		IList<ParserConflictItem>, ICollection<ParserConflictItem>, 
 		IEnumerable<ParserConflictItem>, IEnumerable, IList, ICollection
@@ -35,7 +36,7 @@
 &nbsp; 
 [Choice](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Parser.ParserConflict.Choice)
 &nbsp; 
-获取被选择的冲突项。
+获取默认被选择的冲突项。
 
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
@@ -128,7 +129,7 @@
 &nbsp; 
 [Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
 &nbsp; 
-允许 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 在“垃圾回收”回收 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 之前尝试释放资源并执行其他清理操作。
+允许对象在“垃圾回收”回收之前尝试释放资源并执行其他清理操作。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
