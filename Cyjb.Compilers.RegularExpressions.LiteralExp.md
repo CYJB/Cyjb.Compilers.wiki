@@ -1,0 +1,192 @@
+﻿# LiteralExp 类 #
+
+表示逐字字符串的正则表达式。
+
+## 继承层次结构 ##
+
+ - [System.Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)
+ - &nbsp;&nbsp;[Cyjb.Compilers.RegularExpressions.Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)
+ - &nbsp;&nbsp;&nbsp;&nbsp;[Cyjb.Compilers.RegularExpressions.LiteralExp](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.LiteralExp)
+
+**命名空间：** [Cyjb.Compilers.RegularExpressions](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions)  
+**程序集：**Cyjb.Compilers（在 Cyjb.Compilers.dll 中）
+
+## 语法 ##
+
+	public sealed class LiteralExp : Regex
+
+**LiteralExp** 类公开以下成员。
+
+## 属性 ##
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[Culture](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.LiteralExp.Culture)
+&nbsp; 
+获取忽略大小写时使用的区域信息。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[IgnoreCase](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.LiteralExp.IgnoreCase)
+&nbsp; 
+获取是否忽略大小写。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[Length](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.LiteralExp.Length)
+&nbsp; 
+获取当前正则表达式匹配的字符串长度。
+（重写 [Regex.Length](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Length)）
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[Literal](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.LiteralExp.Literal)
+&nbsp; 
+获取正则表达式表示的字符串。
+
+
+## 方法 ##
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[BeginningOfLine](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.BeginningOfLine)
+&nbsp; 
+返回表示当前正则表达式从行的起始位置开始匹配的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[BitwiseOr](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.BitwiseOr)
+&nbsp; 
+返回表示当前正则表达式与指定的正则表达式并联的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Concat](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Concat)
+&nbsp; 
+返回表示当前正则表达式与指定的正则表达式连接的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[EndOfLine](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.EndOfLine)
+&nbsp; 
+返回表示当前正则表达式要到达行的结束位置的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Equals](http://msdn2.microsoft.com/zh-CN/library/bsc2ak47)
+&nbsp; 
+确定指定的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 是否等于当前的 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
+
+![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
+&nbsp; 
+[Finalize](http://msdn2.microsoft.com/zh-CN/library/4k87zsw7)
+&nbsp; 
+允许对象在“垃圾回收”回收之前尝试释放资源并执行其他清理操作。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetHashCode](http://msdn2.microsoft.com/zh-CN/library/zdee4b3y)
+&nbsp; 
+用作特定类型的哈希函数。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[GetType](http://msdn2.microsoft.com/zh-CN/library/dfwy45w9)
+&nbsp; 
+获取当前实例的 [Type](http://msdn2.microsoft.com/zh-CN/library/42892f65)。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
+
+![受保护的方法](http://i.msdn.microsoft.com/dynimg/IC155188.gif)
+&nbsp; 
+[MemberwiseClone](http://msdn2.microsoft.com/zh-CN/library/57ctke0a)
+&nbsp; 
+创建当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的浅表副本。
+（继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Optional](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Optional)
+&nbsp; 
+返回表示当前正则表达式可选的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Positive](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Positive)
+&nbsp; 
+返回表示当前正则表达式的正闭包的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Repeat(int)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Repeat)
+&nbsp; 
+返回表示当前正则表达式重复多次的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Repeat(int, int)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Repeat)
+&nbsp; 
+返回表示当前正则表达式重复多次的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[RepeatMaxTimes](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.RepeatMaxTimes)
+&nbsp; 
+返回表示当前正则表达式至多重复 *maxTimes* 次的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[RepeatMinTimes](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.RepeatMinTimes)
+&nbsp; 
+返回表示当前正则表达式至少重复 *minTimes* 次的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Star](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Star)
+&nbsp; 
+返回表示当前正则表达式的 Kleene 闭包的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[ToString](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.LiteralExp.ToString)
+&nbsp; 
+返回当前对象的字符串表示形式。
+（重写 [Object.ToString()](http://msdn2.microsoft.com/zh-CN/library/7bxwbwt2)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Trailing](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Trailing)
+&nbsp; 
+返回表示当前正则表达式要向前看指定内容的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[Union](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex.Union)
+&nbsp; 
+返回表示当前正则表达式与指定的正则表达式并联的正则表达式。
+（继承自 [Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)）
+
+## 请参见 ##
+
+**参考**
+
+ - [Cyjb.Compilers.RegularExpressions 命名空间](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions)
+
+***
+[Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compilers)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。

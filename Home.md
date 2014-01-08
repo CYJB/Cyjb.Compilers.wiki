@@ -1,6 +1,6 @@
-﻿这是我开发的 C# 基础类库，以 BSD 协议发布，基于 .Net Framework 4.0，使用 Visual Studio 2012 作为开发工具。
+﻿这是我开发的 C# 编译类库，以 BSD 协议发布。基于 .Net Framework 4.0，使用 Visual Studio 2012 作为开发工具。
 
-本项目包括一些与编译相关的类，目前仅包括词法分析器。
+本项目包括一些与编译相关的类，目前包括词法分析器和 LALR 语法分析器。
 
 关于详细的实现和原理，请访问我的[博客](http://www.cnblogs.com/cyjb/)。
 
@@ -15,21 +15,21 @@ C# 词法分析器系列博文
 
 # 命名空间 #
 
-[Cyjb.Compiler](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler)
+[Cyjb.Compilers](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers)
 &nbsp;
-Cyjb.Compiler 命名空间包含与语法规则定义，以及获取词法分析器相关的类。
+Cyjb.Compilers 命名空间包含与语法规则定义，以及获取词法分析器、语法分析器相关的类。
 
-[Cyjb.Compiler.Lexer](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Lexer)
+[Cyjb.Compilers.Lexers](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Lexers)
 &nbsp;
-Cyjb.Compiler.Lexer 命名空间包含与编译原理中词法分析相关的类，可以用于构造词法分析器。
+Cyjb.Compilers.Lexers 命名空间包含与编译原理中词法分析相关的类，可以用于构造词法分析器。
 
-[Cyjb.Compiler.Parser](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.Parser)
+[Cyjb.Compilers.Parsers](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Parsers)
 &nbsp;
-Cyjb.Compiler.Parser 命名空间包含与编译原理中语法分析相关的类，可以用于构造语法分析器。
+Cyjb.Compilers.Parsers 命名空间包含与编译原理中语法分析相关的类，可以用于构造语法分析器。
 
-[Cyjb.Compiler.RegularExpressions](https://github.com/CYJB/Cyjb.Compiler/wiki/Cyjb.Compiler.RegularExpressions)
+[Cyjb.Compilers.RegularExpressions](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions)
 &nbsp;
-Cyjb.Compiler.RegularExpressions 命名空间包含与编译原理中正则表达式相关的类，可以用于表示词法。
+Cyjb.Compilers.RegularExpressions 命名空间包含与编译原理中正则表达式相关的类，可以用于表示词法。
 
 ***
-[Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compiler)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
+[Cyjb 编译类库](https://github.com/CYJB/Cyjb.Compilers)文档，欢迎访问我的[博客](http://www.cnblogs.com/cyjb/)。
