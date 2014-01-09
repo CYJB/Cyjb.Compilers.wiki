@@ -23,16 +23,16 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[DefineSymbol(T, Regex, Action&lt;ReaderController&lt;T&gt;&gt;, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_T,Regex,Action{ReaderController{T}},IEnumerable{String})
+[DefineSymbol(T, Regex, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_T,Regex,IEnumerable{String})
 &nbsp; 
-在指定上下文中定义具有指定正则表达式和动作的终结符。
+在指定上下文中定义使用默认接受动作的终结符。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[DefineSymbol(T, Regex, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_T,Regex,IEnumerable{String})
+[DefineSymbol(T, Regex, IEnumerable&lt;string&gt;, Action&lt;ReaderController&lt;T&gt;&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_T,Regex,IEnumerable{String},Action{ReaderController{T}})
 &nbsp; 
-在指定上下文中定义使用默认接受动作的终结符。
+在指定上下文中定义具有指定正则表达式和动作的终结符。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -65,7 +65,7 @@
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[DefineSymbol(Regex, Action&lt;ReaderController&lt;T&gt;&gt;, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_Regex,Action{ReaderController{T}},IEnumerable{String})
+[DefineSymbol(Regex, IEnumerable&lt;string&gt;, Action&lt;ReaderController&lt;T&gt;&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_Regex,IEnumerable{String},Action{ReaderController{T}})
 &nbsp; 
 在指定上下文中定义具有指定正则表达式和动作的终结符。
 

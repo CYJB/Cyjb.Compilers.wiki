@@ -1,4 +1,4 @@
-﻿# Grammar&lt;T&gt;.DefineSymbol 方法 (T, Regex, Action&lt;ReaderController&lt;T&gt;&gt;, IEnumerable&lt;string&gt;) #
+﻿# Grammar&lt;T&gt;.DefineSymbol 方法 (T, Regex, IEnumerable&lt;string&gt;, Action&lt;ReaderController&lt;T&gt;&gt;) #
 
 在指定上下文中定义具有指定正则表达式和动作的终结符。
 
@@ -10,8 +10,8 @@
 	public void DefineSymbol (
 		T id,
 		Regex regex,
-		Action<ReaderController<T>> action,
-		IEnumerable<string> contexts
+		IEnumerable<string> contexts,
+		Action<ReaderController<T>> action
 	)
 
 
@@ -25,13 +25,13 @@
 &nbsp;&nbsp;类型：[Cyjb.Compilers.RegularExpressions.Regex](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.RegularExpressions.Regex)  
 &nbsp;&nbsp;终结符对应的正则表达式。
 
-*action*  
-&nbsp;&nbsp;类型：[System.Action](http://msdn2.microsoft.com/zh-CN/library/018hxwa8)<[ReaderController](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.ReaderController`1)<[T](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1)>>  
-&nbsp;&nbsp;终结符的动作。
-
 *contexts*  
 &nbsp;&nbsp;类型：[System.Collections.Generic.IEnumerable](http://msdn2.microsoft.com/zh-CN/library/9eekhta0)<[String](http://msdn2.microsoft.com/zh-CN/library/s1wwdcbf)>  
 &nbsp;&nbsp;定义终结符的上下文。
+
+*action*  
+&nbsp;&nbsp;类型：[System.Action](http://msdn2.microsoft.com/zh-CN/library/018hxwa8)<[ReaderController](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.ReaderController`1)<[T](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1)>>  
+&nbsp;&nbsp;终结符的动作。
 
 ## 异常 ##
 

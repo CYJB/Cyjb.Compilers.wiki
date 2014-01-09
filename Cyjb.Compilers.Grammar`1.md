@@ -112,16 +112,16 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[DefineSymbol(T, Regex, Action&lt;ReaderController&lt;T&gt;&gt;, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_T,Regex,Action{ReaderController{T}},IEnumerable{String})
+[DefineSymbol(T, Regex, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_T,Regex,IEnumerable{String})
 &nbsp; 
-在指定上下文中定义具有指定正则表达式和动作的终结符。
+在指定上下文中定义使用默认接受动作的终结符。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[DefineSymbol(T, Regex, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_T,Regex,IEnumerable{String})
+[DefineSymbol(T, Regex, IEnumerable&lt;string&gt;, Action&lt;ReaderController&lt;T&gt;&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_T,Regex,IEnumerable{String},Action{ReaderController{T}})
 &nbsp; 
-在指定上下文中定义使用默认接受动作的终结符。
+在指定上下文中定义具有指定正则表达式和动作的终结符。
 
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
@@ -154,7 +154,7 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
-[DefineSymbol(Regex, Action&lt;ReaderController&lt;T&gt;&gt;, IEnumerable&lt;string&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_Regex,Action{ReaderController{T}},IEnumerable{String})
+[DefineSymbol(Regex, IEnumerable&lt;string&gt;, Action&lt;ReaderController&lt;T&gt;&gt;)](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.DefineSymbol_Regex,IEnumerable{String},Action{ReaderController{T}})
 &nbsp; 
 在指定上下文中定义具有指定正则表达式和动作的终结符。
 
@@ -246,9 +246,9 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 ## 备注 ##
 
 
-泛型参数 *T* 必须是一个枚举类型，用于标识词法单元。其中包含了所有终结符和非终结符的定义，要求终结符必须先于非终结符定义，而且它们的值必须是从零开始且连续的。
+泛型参数 *T* 必须是一个枚举类型，用于标识词法单元。其中包含了所有终结符和非终结符的定义，要求终结符必须先于非终结符定义，而且它们的值必须是从零开始的。
 
-对于词法分析中的冲突，总是选择最长的词素。如果最长的词素可以与多个模式匹配，则选择最先被定义的模式。关于词法分析的相关信息，请参考我的系列博文[《C# 词法分析器（一）词法分析介绍》](http://www.cnblogs.com/cyjb/archive/p/LexerIntroduce.html)。
+对于词法分析中的冲突，总是选择最长的词素。如果最长的词素可以与多个模式匹配，则选择最先被定义的模式。关于词法分析的相关信息，请参考我的系列博文[《C# 词法分析器（一）词法分析介绍》](http://www.cnblogs.com/cyjb/archive/p/LexerIntroduce.html)，词法分析器的使用指南请参见[《C# 词法分析器（七）总结》](http://www.cnblogs.com/cyjb/archive/p/LexerSummary.html)。
 
 
 ## 示例 ##
@@ -272,12 +272,9 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 	string source = "1 + 20 * 3 / 4*(5+6)";
 	// 构造词法分析器。
 	TokenReader<Calc> reader = grammar.GetReader(source);
-	while (true) {
-		Token<Calc> token = reader.ReadToken();
+	foreach (Token<Calc> token in reader)
+	{
 		Console.WriteLine(token);
-		if (token.IsEndOfFile) {
-			break;
-		}
 	}
 
 下面构造一个相应的语法分析器：
@@ -316,6 +313,7 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 
 **其它资源**
 
+ - [《C# 词法分析器（七）总结》](http://www.cnblogs.com/cyjb/archive/p/LexerSummary.html)
  - [《C# 词法分析器（一）词法分析介绍》](http://www.cnblogs.com/cyjb/archive/p/LexerIntroduce.html)
 
 ***
