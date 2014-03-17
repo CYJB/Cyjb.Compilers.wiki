@@ -33,6 +33,13 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
+[Contexts](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.Contexts)
+&nbsp; 
+获取词法分析器上下文列表。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
 [LexerRule](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.LexerRule)
 &nbsp; 
 获取识别当前语法规则的词法分析器规则。
@@ -43,6 +50,13 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 [ParserRule](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.ParserRule)
 &nbsp; 
 获取识别当前语法规则的语法分析器规则。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
+[Regexs](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Grammar`1.Regexs)
+&nbsp; 
+获取定义的正则表达式列表。
 
 
 ## 方法 ##

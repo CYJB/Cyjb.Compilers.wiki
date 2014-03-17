@@ -39,6 +39,13 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 
 ![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
 &nbsp; 
+[ContainsBeginningOfLineHeader](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Lexers.LexerRule`1.ContainsBeginningOfLineHeader)
+&nbsp; 
+获取当前词法分析器中，是否包含与行首匹配对应的头节点。
+
+
+![公共属性](http://i.msdn.microsoft.com/dynimg/IC74937.gif)
+&nbsp; 
 [ContextCount](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Lexers.LexerRule`1.ContextCount)
 &nbsp; 
 获取词法分析器中定义的上下文数量。
@@ -157,6 +164,20 @@ T : 词法单元标识符的类型，必须是一个枚举类型。
 &nbsp; 
 创建当前 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b) 的浅表副本。
 （继承自 [Object](http://msdn2.microsoft.com/zh-CN/library/e5kfa45b)）
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[RemoveBeginningOfLineHeader](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Lexers.LexerRule`1.RemoveBeginningOfLineHeader)
+&nbsp; 
+移除行首匹配的头节点，该操作会将头节点的数量减半，并调整状态索引。
+
+
+![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
+&nbsp; 
+[SortStates](https://github.com/CYJB/Cyjb.Compilers/wiki/Cyjb.Compilers.Lexers.LexerRule`1.SortStates)
+&nbsp; 
+对状态进行排序。
+
 
 ![公共方法](http://i.msdn.microsoft.com/dynimg/IC91302.gif)
 &nbsp; 
