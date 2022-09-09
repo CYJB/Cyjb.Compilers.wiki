@@ -1,0 +1,23 @@
+# LexerData(*T*).CharClasses 属性 
+ 
+
+获取词法分析的字符类映射。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public CharClassMap CharClasses { get; }
+```
+
+
+#### 属性值
+Type: <a href="T_Cyjb_Compilers_Lexers_CharClassMap">CharClassMap</a>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Lexers_LexerData_1">LexerData(T) 类</a><br /><a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers 命名空间</a><br />

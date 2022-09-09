@@ -1,0 +1,26 @@
+# DfaStateData.Symbols 属性 
+ 
+
+符号索引列表，按符号索引排序。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public int[] Symbols { get; }
+```
+
+
+#### 属性值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>[]
+
+## Remarks
+使用负数表示向前看的头状态。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Lexers_DfaStateData">DfaStateData 类</a><br /><a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers 命名空间</a><br />

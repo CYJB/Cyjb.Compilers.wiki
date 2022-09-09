@@ -1,0 +1,28 @@
+# LexRegex.Literal 方法 
+ 
+
+返回表示字符串的正则表达式。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_RegularExpressions">Cyjb.Compilers.RegularExpressions</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+public static LexRegex Literal(
+	string text
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>text</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">System.String</a><br />要表示的字符串。</dd></dl>
+
+#### 返回值
+Type: <a href="T_Cyjb_Compilers_RegularExpressions_LexRegex">LexRegex</a><br />表示字符串的正则表达式。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_RegularExpressions_LexRegex">LexRegex 类</a><br /><a href="N_Cyjb_Compilers_RegularExpressions">Cyjb.Compilers.RegularExpressions 命名空间</a><br />

@@ -1,0 +1,31 @@
+# ILexerFactory(*T*).CreateTokenlizer 方法 (SourceReader)
+ 
+
+创建分析指定源文件的词法分析器。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.0
+
+## 语法
+
+**C#**<br />
+``` C#
+Tokenlizer<T> CreateTokenlizer(
+	SourceReader source
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>source</dt><dd>Type: <a href="T_Cyjb_Text_SourceReader">Cyjb.Text.SourceReader</a><br />要读取的源文件。</dd></dl>
+
+#### 返回值
+Type: <a href="T_Cyjb_Text_Tokenlizer_1">Tokenlizer</a>(<a href="T_Cyjb_Compilers_Lexers_ILexerFactory_1">*T*</a>)<br />指定源文件的词法分析器。
+
+## Exceptions
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*source* 为 `null`。</td></tr></table>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Lexers_ILexerFactory_1">ILexerFactory(T) 接口</a><br /><a href="Overload_Cyjb_Compilers_Lexers_ILexerFactory_1_CreateTokenlizer">CreateTokenlizer 重载</a><br /><a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers 命名空间</a><br />
