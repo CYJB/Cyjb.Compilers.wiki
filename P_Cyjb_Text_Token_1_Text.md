@@ -3,7 +3,7 @@
 
 获取词法单元的文本。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
 
 ## 语法
 
@@ -11,7 +11,7 @@
 ``` C#
 public string Text {
 	get;
- }
+ set; }
 ```
 
 

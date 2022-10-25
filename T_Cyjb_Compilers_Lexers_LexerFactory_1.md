@@ -6,13 +6,12 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Compilers.Lexers.LexerFactory(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
 
 ## 语法
 
 **C#**<br />
 ``` C#
-[SerializableAttribute]
 public sealed class LexerFactory<T> : ILexerFactory<T>
 where T : struct, new()
 
@@ -30,8 +29,8 @@ The LexerFactory(T) type exposes the following members.
 <a href="#lexerfactory(*t*)-类">Back to Top</a>
 
 ## 方法
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerFactory_1_CreateTokenlizer">CreateTokenlizer(SourceReader)</a></td><td>
-创建分析指定源文件的词法分析器。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerFactory_1_CreateTokenlizer_1">CreateTokenlizer(String)</a></td><td>
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerFactory_1_CreateTokenizer">CreateTokenizer(SourceReader)</a></td><td>
+创建分析指定源文件的词法分析器。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerFactory_1_CreateTokenizer_1">CreateTokenizer(String)</a></td><td>
 创建分析指定源文件的词法分析器。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)" target="_blank" rel="noopener noreferrer">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.
  (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gethashcode#system-object-gethashcode" target="_blank" rel="noopener noreferrer">GetHashCode</a></td><td>

@@ -1,7 +1,7 @@
 # Cyjb.Compilers 命名空间
  
 
-Cyjb.Compilers 命名空间包含
+Cyjb.Compilers 命名空间包含编译相关的基础类。
 
 
 ## 类

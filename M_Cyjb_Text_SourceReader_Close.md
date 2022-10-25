@@ -3,7 +3,7 @@
 
 关闭 <a href="T_Cyjb_Text_SourceReader">SourceReader</a> 对象和基础字符读取器，并释放与读取器关联的所有系统资源。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
 
 ## 语法
 

@@ -12,7 +12,6 @@
 
 **C#**<br />
 ``` C#
-[SerializableAttribute]
 public sealed class RegexCharClass : IEquatable<RegexCharClass>
 ```
 

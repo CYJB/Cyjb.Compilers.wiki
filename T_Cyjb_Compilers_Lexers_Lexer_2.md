@@ -73,7 +73,7 @@ Returns a string that represents the current object.
 enum Calc { Id, Add, Sub, Mul, Div, Pow, LBrace, RBrace }
 Lexer<Calc> lexer = new Lexer<Calc>();
 // 终结符的定义。
-lexer.DefineSymbol("[0-9]+").Kind(Calc.Id).Action(c => c.Accept(int.Parse(c.Text)));
+lexer.DefineSymbol("[0-9]+").Kind(Calc.Id).Action(c => c.Accept(double.Parse(c.Text)));
 lexer.DefineSymbol("\\+").Kind(Calc.Add);
 lexer.DefineSymbol("\\-").Kind(Calc.Sub);
 lexer.DefineSymbol("\\*").Kind(Calc.Mul);
@@ -83,12 +83,12 @@ lexer.DefineSymbol("\\(").Kind(Calc.LBrace);
 lexer.DefineSymbol("\\)").Kind(Calc.RBrace);
 // 吃掉所有空白。
 lexer.DefineSymbol("\\s");
-ILexerFactory<Calc> factory = lexer.GetFactory();
+ILexerFactory<Calc> lexerFactory = lexer.GetFactory();
 // 要分析的源文件。
 string source = "1 + 20 * 3 / 4*(5+6)";
-TokenReader<Calc> reader = factory.CreateReader(source);
+ITokenizer<Calc> tokenizer = lexerFactory.CreateTokenizer(source);
 // 构造词法分析器。
-foreach (Token<Calc> token in reader)
+foreach (Token<Calc> token in tokenizer)
 {
     Console.WriteLine(token);
 }

@@ -1,0 +1,20 @@
+# ParserController(*T*).PanicRecover 方法 
+ 
+
+使用恐慌模式进行错误恢复。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+
+## 语法
+
+**C#**<br />
+``` C#
+protected virtual void PanicRecover()
+```
+
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Parsers_ParserController_1">ParserController(T) 类</a><br /><a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers 命名空间</a><br />

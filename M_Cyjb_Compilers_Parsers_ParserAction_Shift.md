@@ -1,0 +1,28 @@
+# ParserAction.Shift 方法 
+ 
+
+返回表示移入的分析器动作。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+
+## 语法
+
+**C#**<br />
+``` C#
+public static ParserAction Shift(
+	int index
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />移入后要压栈的状态编号。</dd></dl>
+
+#### 返回值
+Type: <a href="T_Cyjb_Compilers_Parsers_ParserAction">ParserAction</a><br />表示移入的分析器动作。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Parsers_ParserAction">ParserAction 结构</a><br /><a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers 命名空间</a><br />

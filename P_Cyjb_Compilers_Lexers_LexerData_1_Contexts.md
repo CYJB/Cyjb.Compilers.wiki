@@ -3,18 +3,18 @@
 
 获取词法分析的上下文数据。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public IReadOnlyDictionary<string, ContextData<T>> Contexts { get; }
+public IReadOnlyDictionary<string, ContextData> Contexts { get; }
 ```
 
 
 #### 属性值
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2" target="_blank" rel="noopener noreferrer">IReadOnlyDictionary</a>(<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a>, <a href="T_Cyjb_Compilers_Lexers_ContextData_1">ContextData</a>(<a href="T_Cyjb_Compilers_Lexers_LexerData_1">*T*</a>))
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2" target="_blank" rel="noopener noreferrer">IReadOnlyDictionary</a>(<a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a>, <a href="T_Cyjb_Compilers_Lexers_ContextData">ContextData</a>)
 
 ## 参见
 

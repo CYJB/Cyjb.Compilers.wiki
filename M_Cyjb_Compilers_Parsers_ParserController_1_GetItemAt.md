@@ -1,0 +1,28 @@
+# ParserController(*T*).GetItemAt 方法 
+ 
+
+返回指定索引处的元素。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+
+## 语法
+
+**C#**<br />
+``` C#
+protected override ParserNode<T> GetItemAt(
+	int index
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />要返回元素的从零开始的索引。</dd></dl>
+
+#### 返回值
+Type: <a href="T_Cyjb_Text_ParserNode_1">ParserNode</a>(<a href="T_Cyjb_Compilers_Parsers_ParserController_1">*T*</a>)<br />位于指定索引处的元素。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Parsers_ParserController_1">ParserController(T) 类</a><br /><a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers 命名空间</a><br />

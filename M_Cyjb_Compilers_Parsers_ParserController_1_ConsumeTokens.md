@@ -1,0 +1,25 @@
+# ParserController(*T*).ConsumeTokens 方法 
+ 
+
+跳过词法单元，直到遇到指定类型的词法单元。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+
+## 语法
+
+**C#**<br />
+``` C#
+protected void ConsumeTokens(
+	IReadOnlySet<T> targetKinds
+)
+```
+
+
+#### 参数
+&nbsp;<dl><dt>targetKinds</dt><dd>Type: <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlyset-1" target="_blank" rel="noopener noreferrer">System.Collections.Generic.IReadOnlySet</a>(<a href="T_Cyjb_Compilers_Parsers_ParserController_1">*T*</a>)<br />目标词法单元类型集合。</dd></dl>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Parsers_ParserController_1">ParserController(T) 类</a><br /><a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers 命名空间</a><br />

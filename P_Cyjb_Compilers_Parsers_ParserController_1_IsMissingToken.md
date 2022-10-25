@@ -1,0 +1,23 @@
+# ParserController(*T*).IsMissingToken 属性 
+ 
+
+获取或设置错误恢复时是否缺少了词法单元。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+
+## 语法
+
+**C#**<br />
+``` C#
+protected bool IsMissingToken { get; set; }
+```
+
+
+#### 属性值
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Parsers_ParserController_1">ParserController(T) 类</a><br /><a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers 命名空间</a><br />

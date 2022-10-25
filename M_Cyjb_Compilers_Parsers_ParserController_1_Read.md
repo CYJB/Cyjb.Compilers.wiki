@@ -1,0 +1,23 @@
+# ParserController(*T*).Read 方法 
+ 
+
+读取下一个词法单元，并提升输入流的位置。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+
+## 语法
+
+**C#**<br />
+``` C#
+protected Token<T> Read()
+```
+
+
+#### 返回值
+Type: <a href="T_Cyjb_Text_Token_1">Token</a>(<a href="T_Cyjb_Compilers_Parsers_ParserController_1">*T*</a>)<br />下一个词法单元。
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Parsers_ParserController_1">ParserController(T) 类</a><br /><a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers 命名空间</a><br />

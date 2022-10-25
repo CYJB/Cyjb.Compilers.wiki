@@ -3,7 +3,7 @@
 
 表示词法分析器的工厂。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
 
 ## 语法
 
@@ -19,8 +19,8 @@ where T : struct, new()
 &nbsp;<dl><dt>T</dt><dd>词法单元标识符的类型，一般是一个枚举类型。</dd></dl>
 
 ## 方法
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_ILexerFactory_1_CreateTokenlizer">CreateTokenlizer(SourceReader)</a></td><td>
-创建分析指定源文件的词法分析器。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_ILexerFactory_1_CreateTokenlizer_1">CreateTokenlizer(String)</a></td><td>
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_ILexerFactory_1_CreateTokenizer">CreateTokenizer(SourceReader)</a></td><td>
+创建分析指定源文件的词法分析器。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_ILexerFactory_1_CreateTokenizer_1">CreateTokenizer(String)</a></td><td>
 创建分析指定源文件的词法分析器。</td></tr></table>&nbsp;
 <a href="#ilexerfactory(*t*)-接口">Back to Top</a>
 

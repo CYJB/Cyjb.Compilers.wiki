@@ -9,7 +9,6 @@ Cyjb.Compilers.Lexers 命名空间包含与词法分析相关的功能。
 表示一个字符类。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_CharClassMap">CharClassMap</a></td><td>
 表示字符类的映射。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_CharClassSet">CharClassSet</a></td><td>
 表示自动机中使用的字符类集合。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_ContextData">ContextData</a></td><td>
-提供词法分析中上下文数据的扩展功能。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_ContextData_1">ContextData(T)</a></td><td>
 表示词法分析中上下文的数据。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_Dfa">Dfa</a></td><td>
 表示确定有穷自动机（DFA）。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_DfaData">DfaData</a></td><td>
 DFA 的数据。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_DfaState">DfaState</a></td><td>

@@ -87,12 +87,12 @@ lexer.DefineSymbol("\\(").Kind(Calc.LBrace);
 lexer.DefineSymbol("\\)").Kind(Calc.RBrace);
 // 吃掉所有空白。
 lexer.DefineSymbol("\\s");
-ILexerFactory<Calc> factory = lexer.GetFactory();
+ILexerFactory<Calc> lexerFactory = lexer.GetFactory();
 // 要分析的源文件。
 string source = "1 + 20 * 3 / 4*(5+6)";
-TokenReader<Calc> reader = factory.CreateReader(source);
+ITokenizer<Calc> tokenizer = lexerFactory.CreateTokenizer(source);
 // 构造词法分析器。
-foreach (Token<Calc> token in reader)
+foreach (Token<Calc> token in tokenizer)
 {
     Console.WriteLine(token);
 }
