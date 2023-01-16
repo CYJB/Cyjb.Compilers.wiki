@@ -3,7 +3,7 @@
 
 获取或设置共享的上下文对象。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 
@@ -17,7 +17,7 @@ Object? SharedContext { get; set; }
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>
 
 ## Remarks
-可以与外部（例如语法分析器）共享信息。
+可以与外部（例如词法分析器）共享信息，只能够在首次调用 <a href="M_Cyjb_Text_ITokenParser_1_Parse">Parse()</a> 前设置。
 
 ## 参见
 

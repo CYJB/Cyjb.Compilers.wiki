@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Compilers.Lexers.LexerData(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 
@@ -39,7 +39,8 @@ The LexerData(T) type exposes the following members.
 获取是否用到了 Reject 动作。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerData_1_States">States</a></td><td>
 获取 DFA 的状态列表。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerData_1_Terminals">Terminals</a></td><td>
 获取词法分析的终结符列表。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerData_1_TrailingType">TrailingType</a></td><td>
-获取词法分析的向前看符号的类型。</td></tr></table>&nbsp;
+获取词法分析的向前看符号的类型。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerData_1_UseShortest">UseShortest</a></td><td>
+获取是否用到了最短匹配。</td></tr></table>&nbsp;
 <a href="#lexerdata(*t*)-类">Back to Top</a>
 
 ## 方法

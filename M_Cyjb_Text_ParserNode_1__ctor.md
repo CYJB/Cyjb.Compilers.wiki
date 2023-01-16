@@ -3,7 +3,7 @@
 
 使用指定的词法单元初始化 <a href="T_Cyjb_Text_ParserNode_1">ParserNode(T)</a> 类的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 

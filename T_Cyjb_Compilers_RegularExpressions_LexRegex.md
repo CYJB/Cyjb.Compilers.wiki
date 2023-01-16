@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Compilers.RegularExpressions.LexRegex<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="#继承层次">更多...</a>
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_RegularExpressions">Cyjb.Compilers.RegularExpressions</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_RegularExpressions">Cyjb.Compilers.RegularExpressions</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.8
 
 ## 语法
 
@@ -78,6 +78,11 @@ Creates a shallow copy of the current <a href="https://docs.microsoft.com/dotnet
 返回指定的 LexRegex 是否不相等。</td></tr></table>&nbsp;
 <a href="#lexregex-类">Back to Top</a>
 
+## 字段
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")![静态成员](media/static.gif "静态成员")</td><td><a href="F_Cyjb_Compilers_RegularExpressions_LexRegex_EOF">EOF</a></td><td>
+表示文件结束的正则表达式，只能用于先前看表达式中。</td></tr></table>&nbsp;
+<a href="#lexregex-类">Back to Top</a>
+
 ## Remarks
 这里的正则表达式，与 <a href="https://docs.microsoft.com/zh-cn/dotnet/standard/base-types/regular-expressions" target="_blank" rel="noopener noreferrer">
             .NET 正则表达式</a>不同，它是专门用于定义词法的。更多信息请参考我的系列博文 <a href="http://www.cnblogs.com/cyjb/archive/p/LexerRegex.html" target="_blank" rel="noopener noreferrer">
@@ -93,4 +98,4 @@ Creates a shallow copy of the current <a href="https://docs.microsoft.com/dotnet
 <a href="http://www.cnblogs.com/cyjb/archive/p/LexerRegex.html" target="_blank" rel="noopener noreferrer">
             《C# 词法分析器（三）正则表达式》</a><br />
 
-## 继承层次<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Compilers.RegularExpressions.LexRegex<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_AlternationExp">Cyjb.Compilers.RegularExpressions.AlternationExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_AnchorExp">Cyjb.Compilers.RegularExpressions.AnchorExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_CharClassExp">Cyjb.Compilers.RegularExpressions.CharClassExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_ConcatenationExp">Cyjb.Compilers.RegularExpressions.ConcatenationExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_LiteralExp">Cyjb.Compilers.RegularExpressions.LiteralExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_QuantifierExp">Cyjb.Compilers.RegularExpressions.QuantifierExp</a><br />
+## 继承层次<a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Compilers.RegularExpressions.LexRegex<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_AlternationExp">Cyjb.Compilers.RegularExpressions.AlternationExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_AnchorExp">Cyjb.Compilers.RegularExpressions.AnchorExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_CharClassExp">Cyjb.Compilers.RegularExpressions.CharClassExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_ConcatenationExp">Cyjb.Compilers.RegularExpressions.ConcatenationExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_EndOfFileExp">Cyjb.Compilers.RegularExpressions.EndOfFileExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_LiteralExp">Cyjb.Compilers.RegularExpressions.LiteralExp</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_RegularExpressions_QuantifierExp">Cyjb.Compilers.RegularExpressions.QuantifierExp</a><br />

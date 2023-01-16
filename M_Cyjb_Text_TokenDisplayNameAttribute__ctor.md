@@ -3,7 +3,7 @@
 
 使用指定的显示名称初始化 <a href="T_Cyjb_Text_TokenDisplayNameAttribute">TokenDisplayNameAttribute</a> 类的新实例。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 

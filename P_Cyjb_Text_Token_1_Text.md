@@ -3,15 +3,13 @@
 
 获取词法单元的文本。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public string Text {
-	get;
- set; }
+public string Text { get; set; }
 ```
 
 

@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Compilers.Parsers.ParserStateData(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 
@@ -32,8 +32,7 @@ The ParserStateData(T) type exposes the following members.
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ParserStateData_1_Actions">Actions</a></td><td>
 获取当前状态的动作字典。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ParserStateData_1_DefaultAction">DefaultAction</a></td><td>
 获取当前状态的默认动作。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ParserStateData_1_Expecting">Expecting</a></td><td>
-获取当前状态的预期词法单元类型集合。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ParserStateData_1_FollowBaseIndex">FollowBaseIndex</a></td><td>
-获取当前状态用于错误恢复的 FOLLOW 集基索引。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ParserStateData_1_RecoverIndex">RecoverIndex</a></td><td>
+获取当前状态的预期词法单元类型集合。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ParserStateData_1_RecoverIndex">RecoverIndex</a></td><td>
 获取当前状态用于错误恢复的产生式定点。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ParserStateData_1_RecoverProduction">RecoverProduction</a></td><td>
 获取当前状态用于错误恢复的产生式。</td></tr></table>&nbsp;
 <a href="#parserstatedata(*t*)-类">Back to Top</a>

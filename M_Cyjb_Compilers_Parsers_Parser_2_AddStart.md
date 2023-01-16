@@ -3,7 +3,7 @@
 
 将指定非终结符标标记为开始符号。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.8
 
 ## 语法
 
@@ -11,13 +11,13 @@
 ``` C#
 public void AddStart(
 	T kind,
-	ParseOption option = ParseOption.ScanToEOF
+	ParseOptions option = ParseOptions.ScanToEOF
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>kind</dt><dd>Type: <a href="T_Cyjb_Compilers_Parsers_Parser_2">*T*</a><br />要标记的开始符号。</dd><dt>option (Optional)</dt><dd>Type: <a href="T_Cyjb_Compilers_Parsers_ParseOption">Cyjb.Compilers.Parsers.ParseOption</a><br />指定开始符号的分析选项。</dd></dl>
+&nbsp;<dl><dt>kind</dt><dd>Type: <a href="T_Cyjb_Compilers_Parsers_Parser_2">*T*</a><br />要标记的开始符号。</dd><dt>option (Optional)</dt><dd>Type: <a href="T_Cyjb_Compilers_Parsers_ParseOptions">Cyjb.Compilers.Parsers.ParseOptions</a><br />指定开始符号的分析选项。</dd></dl>
 
 ## 参见
 

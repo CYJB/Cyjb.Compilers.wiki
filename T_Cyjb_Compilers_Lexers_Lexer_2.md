@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Compilers.Lexers.Lexer(T, TController)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Compilers_Lexers_Lexer_1">Cyjb.Compilers.Lexers.Lexer(T)</a><br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.8
 
 ## 语法
 
@@ -31,7 +31,8 @@ The Lexer(T, TController) type exposes the following members.
 
 ## 属性
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_Lexer_2_Contexts">Contexts</a></td><td>
-获取词法分析器上下文列表。</td></tr></table>&nbsp;
+获取词法分析器上下文列表。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_Lexer_2_TerminalMerge">TerminalMerge</a></td><td>
+获取终结符的合并信息。</td></tr></table>&nbsp;
 <a href="#lexer(*t*,-*tcontroller*)-类">Back to Top</a>
 
 ## 方法

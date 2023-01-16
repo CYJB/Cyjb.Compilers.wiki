@@ -6,7 +6,8 @@ The <a href="T_Cyjb_Compilers_Lexers_Lexer_2">Lexer(T, TController)</a> generic 
 
 ## 属性
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_Lexer_2_Contexts">Contexts</a></td><td>
-获取词法分析器上下文列表。</td></tr></table>&nbsp;
+获取词法分析器上下文列表。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_Lexer_2_TerminalMerge">TerminalMerge</a></td><td>
+获取终结符的合并信息。</td></tr></table>&nbsp;
 <a href="#lexer(*t*,-*tcontroller*)-属性">Back to Top</a>
 
 ## 参见

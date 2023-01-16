@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Text.SourceReader<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 
@@ -25,7 +25,8 @@ The SourceReader type exposes the following members.
 
 ## 属性
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_BaseReader">BaseReader</a></td><td>
-获取基础的字符读取器。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_Index">Index</a></td><td>
+获取基础的字符读取器。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_End">End</a></td><td>
+获取或设置结束读取的位置。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_Index">Index</a></td><td>
 获取或设置当前的字符索引。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_IsLineStart">IsLineStart</a></td><td>
 返回当前是否位于行首。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_Locator">Locator</a></td><td>
 获取行列定位器。</td></tr></table>&nbsp;
@@ -44,12 +45,16 @@ Serves as the default hash function.
  (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_GetPosition">GetPosition</a></td><td>
 返回指定索引的行列位置，需要提前 <a href="M_Cyjb_Text_SourceReader_UseLineLocator">UseLineLocator(Int32)</a>。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype" target="_blank" rel="noopener noreferrer">GetType</a></td><td>
 Gets the <a href="https://docs.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> of the current instance.
- (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Peek">Peek()</a></td><td>
+ (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Mark">Mark</a></td><td>
+标记源文件的当前位置。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Peek">Peek()</a></td><td>
 返回下一个可用的字符，但不使用它。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Peek_1">Peek(Int32)</a></td><td>
 返回文本读取器中之后的 *idx* 索引的字符，但不使用它。`Peek(0)` 等价于 <a href="M_Cyjb_Text_SourceReader_Peek">Peek()</a>。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Read">Read()</a></td><td>
 读取文本读取器中的下一个字符并使该字符的位置提升一个字符。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Read_1">Read(Int32)</a></td><td>
-读取文本读取器中之后的 *idx* 索引的字符，并使该字符的位置提升。 `Read(0)` 等价于 <a href="M_Cyjb_Text_SourceReader_Read">Read()</a>。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_ReadedText">ReadedText</a></td><td>
-返回当前位置之前的数据。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.tostring#system-object-tostring" target="_blank" rel="noopener noreferrer">ToString</a></td><td>
+读取文本读取器中之后的 *idx* 索引的字符，并使该字符的位置提升。 `Read(0)` 等价于 <a href="M_Cyjb_Text_SourceReader_Read">Read()</a>。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_ReadBlock_1">ReadBlock(Int32, Int32)</a></td><td>
+读取指定范围的文本。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_ReadBlock">ReadBlock(SourceMark, SourceMark)</a></td><td>
+读取指定标记间的文本。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_ReadedText">ReadedText</a></td><td>
+返回当前位置之前的数据。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Release">Release</a></td><td>
+释放指定的源文件位置标记。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.tostring#system-object-tostring" target="_blank" rel="noopener noreferrer">ToString</a></td><td>
 Returns a string that represents the current object.
  (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Unget">Unget()</a></td><td>
 回退最后被读取的字符，只有之前的数据未被丢弃时才可以进行回退。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_SourceReader_Unget_1">Unget(Int32)</a></td><td>

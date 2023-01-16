@@ -3,7 +3,7 @@
 
 开启行列定位功能，允许通过 <a href="M_Cyjb_Text_SourceReader_GetPosition">GetPosition(Int32)</a> 获取指定索引的行列位置。 需要在读取字符之前设置。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 

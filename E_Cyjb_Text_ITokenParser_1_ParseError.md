@@ -3,18 +3,18 @@
 
 语法分析错误的事件。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 
 **C#**<br />
 ``` C#
-event Action<ITokenParser<T>, TokenParseError> ParseError
+event TokenParseErrorHandler<T> ParseError
 ```
 
 
 #### 值
-Type: <a href="https://learn.microsoft.com/dotnet/api/system.action-2" target="_blank" rel="noopener noreferrer">System.Action</a>(<a href="T_Cyjb_Text_ITokenParser_1">ITokenParser</a>(<a href="T_Cyjb_Text_ITokenParser_1">*T*</a>), <a href="T_Cyjb_Text_TokenParseError">TokenParseError</a>)
+Type: <a href="T_Cyjb_Text_TokenParseErrorHandler_1">Cyjb.Text.TokenParseErrorHandler</a>(<a href="T_Cyjb_Text_ITokenParser_1">*T*</a>)
 
 ## 参见
 

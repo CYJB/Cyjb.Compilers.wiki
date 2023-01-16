@@ -1,9 +1,9 @@
 # ProductionAction.More 字段
  
 
-供 <a href="T_Cyjb_Compilers_Parsers_SymbolOption">ZeroOrMore</a> 和 <a href="T_Cyjb_Compilers_Parsers_SymbolOption">OneOrMore</a> 使用的动作。
+供 <a href="T_Cyjb_Compilers_Parsers_SymbolOptions">ZeroOrMore</a> 和 <a href="T_Cyjb_Compilers_Parsers_SymbolOptions">OneOrMore</a> 使用的动作。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.1
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
 
 ## 语法
 

@@ -3,7 +3,7 @@
 
 NFA 的构造结果。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.8
 
 ## 语法
 
@@ -31,9 +31,7 @@ Returns the fully qualified type name of this instance.
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")</td><td><a href="F_Cyjb_Compilers_Lexers_NfaBuildResult_BeginningOfLine">BeginningOfLine</a></td><td>
 是否是行首限定的。</td></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")</td><td><a href="F_Cyjb_Compilers_Lexers_NfaBuildResult_Head">Head</a></td><td>
 结果的首状态。</td></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")</td><td><a href="F_Cyjb_Compilers_Lexers_NfaBuildResult_Tail">Tail</a></td><td>
-结果的尾状态。</td></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")</td><td><a href="F_Cyjb_Compilers_Lexers_NfaBuildResult_TrailingLength">TrailingLength</a></td><td>
-向前看符号的长度。</td></tr><tr><td>![公共字段](media/pubfield.gif "公共字段")</td><td><a href="F_Cyjb_Compilers_Lexers_NfaBuildResult_UseTrailing">UseTrailing</a></td><td>
-是否使用了向前看符号。</td></tr></table>&nbsp;
+结果的尾状态。</td></tr></table>&nbsp;
 <a href="#nfabuildresult-结构">Back to Top</a>
 
 ## 参见

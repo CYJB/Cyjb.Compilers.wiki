@@ -5,7 +5,10 @@ The <a href="T_Cyjb_Text_Token_1">Token(T)</a> generic type exposes the followin
 
 
 ## 方法
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_Token_1_Equals_1">Equals(Object)</a></td><td>
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_Token_1_Combine_2">Combine(IEnumerable(Token(T)))</a></td><td>
+拼接指定的词法单元。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_Token_1_Combine_1">Combine(Token(T)[])</a></td><td>
+拼接指定的词法单元。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_Token_1_Combine">Combine(Token(T), Token(T))</a></td><td>
+拼接指定的词法单元。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_Token_1_Equals_1">Equals(Object)</a></td><td>
 返回当前对象是否等于另一对象。
  (重写 <a href="https://docs.microsoft.com/dotnet/api/system.valuetype.equals#system-valuetype-equals(system-object)" target="_blank" rel="noopener noreferrer">ValueType.Equals(Object)</a>.)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_Token_1_Equals">Equals(Token(T))</a></td><td>
 返回当前对象是否等于同一类型的另一对象。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")![静态成员](media/static.gif "静态成员")</td><td><a href="M_Cyjb_Text_Token_1_GetDisplayName">GetDisplayName</a></td><td>

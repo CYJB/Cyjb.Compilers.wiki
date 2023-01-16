@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="T_Cyjb_Compilers_Parsers_Parser_2">Cyjb.Compilers.Parsers.Parser</a>(*T*, <a href="T_Cyjb_Compilers_Parsers_ParserController_1">ParserController</a>(*T*))<br />&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.Compilers.Parsers.Parser(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.8
 
 ## 语法
 
@@ -54,7 +54,8 @@ Returns a string that represents the current object.
 
 ## Remarks
 
-泛型参数 *T* 一般是一个枚举类型，用于标识词法单元。 其中包含了所有终结符和非终结符的定义。
+泛型参数 *T* 一般是一个枚举类型，用于标识词法单元。 其中包含了所有终结符和非终结符的定义。关于语法分析的相关信息，请参考我的系列博文 <a href="http://www.cnblogs.com/cyjb/archive/p/ParserIntroduce.html" target="_blank" rel="noopener noreferrer">
+            《C# 语法分析器（一）语法分析介绍》</a>。
 
 
 ## 示例
@@ -96,3 +97,7 @@ Console.WriteLine(parser.Parse().Value);
 
 #### Reference
 <a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers 命名空间</a><br /><a href="T_Cyjb_Compilers_Parsers_ParserData_1">Cyjb.Compilers.Parsers.ParserData(T)</a><br />
+
+#### Other Resources
+<a href="http://www.cnblogs.com/cyjb/archive/p/ParserIntroduce.html" target="_blank" rel="noopener noreferrer">
+            《C# 语法分析器（一）语法分析介绍》</a><br />
