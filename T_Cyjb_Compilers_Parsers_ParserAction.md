@@ -3,13 +3,13 @@
 
 LR 语法分析器的动作。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.8
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.11
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public struct ParserAction : IEquatable<ParserAction>
+public readonly struct ParserAction : IEquatable<ParserAction>
 ```
 
 The ParserAction type exposes the following members.
