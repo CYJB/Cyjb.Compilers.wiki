@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;<a href="T_Cyjb_Compilers_Lexers_Lexer_2">Cyjb.Compilers.Lexers.Lexer</a>(*T*, <a href="T_Cyjb_Compilers_Lexers_LexerController_1">LexerController</a>(*T*))<br />&nbsp;&nbsp;&nbsp;&nbsp;Cyjb.Compilers.Lexers.Lexer(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers (in Cyjb.Compilers.dll) Version: 1.0.14
 
 ## 语法
 

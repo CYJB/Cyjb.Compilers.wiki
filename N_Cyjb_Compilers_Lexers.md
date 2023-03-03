@@ -35,5 +35,6 @@ NFA 的构造结果。</td></tr></table>
 
 ## 枚举
 &nbsp;<table><tr><th></th><th>枚举</th><th>说明</th></tr><tr><td>![公共枚举](media/pubenumeration.gif "公共枚举")</td><td><a href="T_Cyjb_Compilers_Lexers_NfaStateType">NfaStateType</a></td><td>
-表示 NFA 状态的类型。</td></tr><tr><td>![公共枚举](media/pubenumeration.gif "公共枚举")</td><td><a href="T_Cyjb_Compilers_Lexers_TrailingType">TrailingType</a></td><td>
+表示 NFA 状态的类型。</td></tr><tr><td>![公共枚举](media/pubenumeration.gif "公共枚举")</td><td><a href="T_Cyjb_Compilers_Lexers_RejectOptions">RejectOptions</a></td><td>
+拒绝匹配的选项。</td></tr><tr><td>![公共枚举](media/pubenumeration.gif "公共枚举")</td><td><a href="T_Cyjb_Compilers_Lexers_TrailingType">TrailingType</a></td><td>
 向前看符号的类型。</td></tr></table>&nbsp;

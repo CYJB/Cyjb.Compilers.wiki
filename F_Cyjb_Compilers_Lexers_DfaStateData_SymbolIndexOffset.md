@@ -1,19 +1,19 @@
-# DfaStateData.DefaultState 属性 
+# DfaStateData.SymbolIndexOffset 字段
  
 
-获取默认状态。
+符号索引的偏移。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.11
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public int DefaultState { get; }
+public const int SymbolIndexOffset = 3
 ```
 
 
-#### 属性值
+#### 字段值
 Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>
 
 ## 参见
