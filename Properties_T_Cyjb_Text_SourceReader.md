@@ -9,7 +9,7 @@ The <a href="T_Cyjb_Text_SourceReader">SourceReader</a> type exposes the followi
 获取或设置结束读取的位置。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_Index">Index</a></td><td>
 获取或设置当前的字符索引。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_IsLineStart">IsLineStart</a></td><td>
 返回当前是否位于行首。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_SourceReader_Locator">Locator</a></td><td>
-获取行列定位器。</td></tr></table>&nbsp;
+获取关联到的行列定位器。</td></tr></table>&nbsp;
 <a href="#sourcereader-属性">Back to Top</a>
 
 ## 参见

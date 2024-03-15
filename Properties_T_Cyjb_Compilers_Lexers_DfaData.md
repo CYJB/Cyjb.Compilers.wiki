@@ -5,10 +5,9 @@ The <a href="T_Cyjb_Compilers_Lexers_DfaData">DfaData</a> type exposes the follo
 
 
 ## 属性
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_DfaData_Check">Check</a></td><td>
-获取状态检查。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_DfaData_Next">Next</a></td><td>
-获取下一状态列表。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_DfaData_States">States</a></td><td>
-获取 DFA 的状态列表。</td></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_DfaData_States">States</a></td><td>
+获取 DFA 的状态列表。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_DfaData_Trans">Trans</a></td><td>
+获取 DFA 的状态转移。</td></tr></table>&nbsp;
 <a href="#dfadata-属性">Back to Top</a>
 
 ## 参见

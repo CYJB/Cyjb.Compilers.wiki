@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Text.ParserNode(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
@@ -25,7 +25,7 @@ The ParserNode(T) type exposes the following members.
 
 ## 构造函数
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_ParserNode_1__ctor">ParserNode(T)(Token(T))</a></td><td>
-使用指定的词法单元初始化 ParserNode(T) 类的新实例。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_ParserNode_1__ctor_1">ParserNode(T)(T, TextSpan, LineLocator)</a></td><td>
+使用指定的词法单元初始化 ParserNode(T) 类的新实例。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Text_ParserNode_1__ctor_1">ParserNode(T)(T, TextSpan)</a></td><td>
 使用指定的语法节点信息初始化 ParserNode(T) 类的新实例。</td></tr></table>&nbsp;
 <a href="#parsernode(*t*)-类">Back to Top</a>
 
@@ -33,9 +33,7 @@ The ParserNode(T) type exposes the following members.
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_ContainsError">ContainsError</a></td><td>
 获取当前语法节点是否包含错误。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_IsMissing">IsMissing</a></td><td>
 获取当前语法节点是否是由错误恢复逻辑生成的。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_Kind">Kind</a></td><td>
-获取语法节点的类型。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_LinePositionSpan">LinePositionSpan</a></td><td>
-获取语法节点的行列位置范围。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_Locator">Locator</a></td><td>
-获取关联到的行定位器。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_SkippedTokens">SkippedTokens</a></td><td>
+获取语法节点的类型。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_SkippedTokens">SkippedTokens</a></td><td>
 获取当前语法节点前被跳过的词法单元列表。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_Span">Span</a></td><td>
 获取语法节点的范围。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_Text">Text</a></td><td>
 获取语法节点的文本（仅终结符包含文本，非终结符为空字符串）。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_ParserNode_1_Value">Value</a></td><td>

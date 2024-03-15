@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Text.TokenParseError<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Text_MissingTokenError_1">Cyjb.Text.MissingTokenError(T)</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Cyjb_Text_UnexpectedTokenError_1">Cyjb.Text.UnexpectedTokenError(T)</a><br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
@@ -24,8 +24,7 @@ Initializes a new instance of the TokenParseError class</td></tr></table>&nbsp;
 <a href="#tokenparseerror-类">Back to Top</a>
 
 ## 属性
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_TokenParseError_LinePositionSpan">LinePositionSpan</a></td><td>
-获取语法分析错误的行列位置范围。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_TokenParseError_Span">Span</a></td><td>
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_TokenParseError_Span">Span</a></td><td>
 获取语法分析错误的范围。</td></tr></table>&nbsp;
 <a href="#tokenparseerror-类">Back to Top</a>
 

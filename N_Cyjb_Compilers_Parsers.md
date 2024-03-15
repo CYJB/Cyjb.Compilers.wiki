@@ -5,7 +5,8 @@ Cyjb.Compilers.Lexers 命名空间包含与语法分析相关的功能。
 
 
 ## 类
-&nbsp;<table><tr><th></th><th>类</th><th>说明</th></tr><tr><td>![公共类](media/pubclass.gif "公共类")![代码示例](media/CodeExample.png "代码示例")</td><td><a href="T_Cyjb_Compilers_Parsers_Parser_1">Parser(T)</a></td><td>
+&nbsp;<table><tr><th></th><th>类</th><th>说明</th></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Parsers_LRParser_1">LRParser(T)</a></td><td>
+表示 LR 词法单元分析器。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")![代码示例](media/CodeExample.png "代码示例")</td><td><a href="T_Cyjb_Compilers_Parsers_Parser_1">Parser(T)</a></td><td>
 提供构造语法分析器的功能。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")![代码示例](media/CodeExample.png "代码示例")</td><td><a href="T_Cyjb_Compilers_Parsers_Parser_2">Parser(T, TController)</a></td><td>
 提供构造语法分析器的功能。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Parsers_ParserController_1">ParserController(T)</a></td><td>
 表示语法分析器的控制器。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Parsers_ParserData">ParserData</a></td><td>

@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Compilers.Parsers.ProductionData(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
@@ -33,7 +33,8 @@ The ProductionData(T) type exposes the following members.
 获取产生式对应的动作。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ProductionData_1_Body">Body</a></td><td>
 获取产生式体。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ProductionData_1_BodySize">BodySize</a></td><td>
 获取产生式体的大小。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ProductionData_1_Head">Head</a></td><td>
-获取产生式头。</td></tr></table>&nbsp;
+获取产生式头。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ProductionData_1_HeadIndex">HeadIndex</a></td><td>
+获取产生式头的索引。</td></tr></table>&nbsp;
 <a href="#productiondata(*t*)-类">Back to Top</a>
 
 ## 方法

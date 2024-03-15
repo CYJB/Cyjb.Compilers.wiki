@@ -3,7 +3,7 @@
 
 返回指定索引的行列位置，需要提前 <a href="M_Cyjb_Text_SourceReader_UseLineLocator">UseLineLocator(Int32)</a>。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
@@ -22,7 +22,7 @@ public <a href="https://github.com/CYJB/Cyjb/wiki/T_Cyjb_Text_LinePosition" targ
 Type: <a href="https://github.com/CYJB/Cyjb/wiki/T_Cyjb_Text_LinePosition" target="_blank" rel="noopener noreferrer">Cyjb.Text.LinePosition</a><br />指定索引的行列位置。
 
 ## Exceptions
-&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.invalidoperationexception" target="_blank" rel="noopener noreferrer">InvalidOperationException</a></td><td /></tr></table>
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.invalidoperationexception" target="_blank" rel="noopener noreferrer">InvalidOperationException</a></td><td>未提前调用 <a href="M_Cyjb_Text_SourceReader_UseLineLocator">UseLineLocator(Int32)</a>。</td></tr></table>
 
 ## 参见
 

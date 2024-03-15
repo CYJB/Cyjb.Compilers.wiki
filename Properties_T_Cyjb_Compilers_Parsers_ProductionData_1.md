@@ -9,7 +9,8 @@ The <a href="T_Cyjb_Compilers_Parsers_ProductionData_1">ProductionData(T)</a> ge
 获取产生式对应的动作。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ProductionData_1_Body">Body</a></td><td>
 获取产生式体。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ProductionData_1_BodySize">BodySize</a></td><td>
 获取产生式体的大小。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ProductionData_1_Head">Head</a></td><td>
-获取产生式头。</td></tr></table>&nbsp;
+获取产生式头。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Parsers_ProductionData_1_HeadIndex">HeadIndex</a></td><td>
+获取产生式头的索引。</td></tr></table>&nbsp;
 <a href="#productiondata(*t*)-属性">Back to Top</a>
 
 ## 参见

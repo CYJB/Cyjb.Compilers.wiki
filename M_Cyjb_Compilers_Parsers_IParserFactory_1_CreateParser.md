@@ -1,28 +1,20 @@
 # IParserFactory(*T*).CreateParser 方法 
  
 
-创建分析指定的词法单元序列语法分析器。
+创建语法分析器。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
 **C#**<br />
 ``` C#
-ITokenParser<T> CreateParser(
-	ITokenizer<T> tokens
-)
+LRParser<T> CreateParser()
 ```
 
 
-#### 参数
-&nbsp;<dl><dt>tokens</dt><dd>Type: <a href="T_Cyjb_Text_ITokenizer_1">Cyjb.Text.ITokenizer</a>(<a href="T_Cyjb_Compilers_Parsers_IParserFactory_1">*T*</a>)<br />要分析的词法单元序列。</dd></dl>
-
 #### 返回值
-Type: <a href="T_Cyjb_Text_ITokenParser_1">ITokenParser</a>(<a href="T_Cyjb_Compilers_Parsers_IParserFactory_1">*T*</a>)<br />指定词法单元序列的语法分析器。
-
-## Exceptions
-&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*tokens* 为 `null`。</td></tr></table>
+Type: <a href="T_Cyjb_Compilers_Parsers_LRParser_1">LRParser</a>(<a href="T_Cyjb_Compilers_Parsers_IParserFactory_1">*T*</a>)<br />已创建的语法分析器。
 
 ## 参见
 

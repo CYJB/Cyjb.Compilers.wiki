@@ -6,7 +6,7 @@ The <a href="T_Cyjb_Compilers_Parsers_IParserFactory_1">IParserFactory(T)</a> ge
 
 ## 方法
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Parsers_IParserFactory_1_CreateParser">CreateParser</a></td><td>
-创建分析指定的词法单元序列语法分析器。</td></tr></table>&nbsp;
+创建语法分析器。</td></tr></table>&nbsp;
 <a href="#iparserfactory(*t*)-方法">Back to Top</a>
 
 ## 参见

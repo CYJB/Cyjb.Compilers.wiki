@@ -3,14 +3,14 @@
 
 返回当前对象是否等于同一类型的另一对象。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
 **C#**<br />
 ``` C#
 public bool Equals(
-	Token<T> other
+	Token<T>? other
 )
 ```
 
@@ -28,4 +28,4 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_bl
 
 
 #### Reference
-<a href="T_Cyjb_Text_Token_1">Token(T) 结构</a><br /><a href="Overload_Cyjb_Text_Token_1_Equals">Equals 重载</a><br /><a href="N_Cyjb_Text">Cyjb.Text 命名空间</a><br />
+<a href="T_Cyjb_Text_Token_1">Token(T) 类</a><br /><a href="Overload_Cyjb_Text_Token_1_Equals">Equals 重载</a><br /><a href="N_Cyjb_Text">Cyjb.Text 命名空间</a><br />

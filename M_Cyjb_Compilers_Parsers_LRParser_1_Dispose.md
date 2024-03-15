@@ -1,0 +1,23 @@
+# LRParser(*T*).Dispose 方法 
+ 
+
+执行与释放或重置非托管资源相关的应用程序定义的任务。
+
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
+
+## 语法
+
+**C#**<br />
+``` C#
+public void Dispose()
+```
+
+
+#### 实现
+<a href="https://docs.microsoft.com/dotnet/api/system.idisposable.dispose#system-idisposable-dispose" target="_blank" rel="noopener noreferrer">IDisposable.Dispose()</a><br />
+
+## 参见
+
+
+#### Reference
+<a href="T_Cyjb_Compilers_Parsers_LRParser_1">LRParser(T) 类</a><br /><a href="N_Cyjb_Compilers_Parsers">Cyjb.Compilers.Parsers 命名空间</a><br />

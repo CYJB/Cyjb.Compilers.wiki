@@ -14,4 +14,4 @@ The <a href="T_Cyjb_Text_Token_1">Token(T)</a> generic type exposes the followin
 
 
 #### Reference
-<a href="T_Cyjb_Text_Token_1">Token(T) 结构</a><br /><a href="N_Cyjb_Text">Cyjb.Text 命名空间</a><br />
+<a href="T_Cyjb_Text_Token_1">Token(T) 类</a><br /><a href="N_Cyjb_Text">Cyjb.Text 命名空间</a><br />

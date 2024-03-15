@@ -1,34 +1,26 @@
-# LexerFactory(*T*, *TController*).CreateTokenizer 方法 (SourceReader)
+# LexerFactory(*T*, *TController*).CreateTokenizer 方法 
  
 
-创建分析指定源文件的词法分析器。
+创建词法分析器。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public ITokenizer<T> CreateTokenizer(
-	SourceReader source
-)
+public LexerTokenizer<T> CreateTokenizer()
 ```
 
 
-#### 参数
-&nbsp;<dl><dt>source</dt><dd>Type: <a href="T_Cyjb_Text_SourceReader">Cyjb.Text.SourceReader</a><br />要读取的源文件。</dd></dl>
-
 #### 返回值
-Type: <a href="T_Cyjb_Text_ITokenizer_1">ITokenizer</a>(<a href="T_Cyjb_Compilers_Lexers_LexerFactory_2">*T*</a>)<br />指定源文件的词法分析器。
+Type: <a href="T_Cyjb_Compilers_Lexers_LexerTokenizer_1">LexerTokenizer</a>(<a href="T_Cyjb_Compilers_Lexers_LexerFactory_2">*T*</a>)<br />已创建的词法分析器。
 
 #### 实现
-<a href="M_Cyjb_Compilers_Lexers_ILexerFactory_1_CreateTokenizer">ILexerFactory(T).CreateTokenizer(SourceReader)</a><br />
-
-## Exceptions
-&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*source* 为 `null`。</td></tr></table>
+<a href="M_Cyjb_Compilers_Lexers_ILexerFactory_1_CreateTokenizer">ILexerFactory(T).CreateTokenizer()</a><br />
 
 ## 参见
 
 
 #### Reference
-<a href="T_Cyjb_Compilers_Lexers_LexerFactory_2">LexerFactory(T, TController) 类</a><br /><a href="Overload_Cyjb_Compilers_Lexers_LexerFactory_2_CreateTokenizer">CreateTokenizer 重载</a><br /><a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers 命名空间</a><br />
+<a href="T_Cyjb_Compilers_Lexers_LexerFactory_2">LexerFactory(T, TController) 类</a><br /><a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers 命名空间</a><br />

@@ -19,7 +19,8 @@ DFA 的状态数据。</td></tr><tr><td>![公共类](media/pubclass.gif "公共�
 表示词法分析器的控制器。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_LexerData_1">LexerData(T)</a></td><td>
 表示词法分析器的数据。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_LexerFactory_1">LexerFactory(T)</a></td><td>
 表示词法分析器的工厂。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_LexerFactory_2">LexerFactory(T, TController)</a></td><td>
-表示词法分析器的工厂。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_Nfa">Nfa</a></td><td>
+表示词法分析器的工厂。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_LexerTokenizer_1">LexerTokenizer(T)</a></td><td>
+表示词法分析器。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_Nfa">Nfa</a></td><td>
 表示不确定有穷自动机（NFA）。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_NfaState">NfaState</a></td><td>
 表示不确定有穷自动机（NFA）的状态。</td></tr><tr><td>![公共类](media/pubclass.gif "公共类")</td><td><a href="T_Cyjb_Compilers_Lexers_TerminalData_1">TerminalData(T)</a></td><td>
 表示词法分析中终结符的数据。</td></tr></table>

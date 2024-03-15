@@ -3,13 +3,13 @@
 
 读取指定标记间的文本。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
 **C#**<br />
 ``` C#
-public string ReadBlock(
+public StringView ReadBlock(
 	SourceMark start,
 	SourceMark end
 )
@@ -20,7 +20,7 @@ public string ReadBlock(
 &nbsp;<dl><dt>start</dt><dd>Type: <a href="T_Cyjb_Text_SourceMark">Cyjb.Text.SourceMark</a><br />起始标记（包含）。</dd><dt>end</dt><dd>Type: <a href="T_Cyjb_Text_SourceMark">Cyjb.Text.SourceMark</a><br />结束标记（不包含）。</dd></dl>
 
 #### 返回值
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a><br />指定标记间的文本。
+Type: StringView<br />指定标记间的文本。
 
 ## Exceptions
 &nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentexception" target="_blank" rel="noopener noreferrer">ArgumentException</a></td><td>传入的标记已被释放。</td></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>起始和结束标记的顺序不正确。</td></tr></table>

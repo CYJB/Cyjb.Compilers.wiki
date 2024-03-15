@@ -1,28 +1,28 @@
 # SourceReader.Peek 方法 (Int32)
  
 
-返回文本读取器中之后的 *idx* 索引的字符，但不使用它。`Peek(0)` 等价于 <a href="M_Cyjb_Text_SourceReader_Peek">Peek()</a>。
+返回文本读取器中之后的 *offset* 偏移的字符，但不使用它。 `Peek(0)` 等价于 <a href="M_Cyjb_Text_SourceReader_Peek">Peek()</a>。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.14
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
 
 ## 语法
 
 **C#**<br />
 ``` C#
 public char Peek(
-	int idx
+	int offset
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>idx</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />要读取的索引。</dd></dl>
+&nbsp;<dl><dt>offset</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">System.Int32</a><br />要读取的偏移。</dd></dl>
 
 #### 返回值
-Type: <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a><br />文本读取器中之后的 *idx* 索引的字符，或为 <a href="F_Cyjb_Text_SourceReader_InvalidCharacter">InvalidCharacter</a>（如果没有更多的可用字符）。
+Type: <a href="https://docs.microsoft.com/dotnet/api/system.char" target="_blank" rel="noopener noreferrer">Char</a><br />文本读取器中之后的 *offset* 偏移的字符， 或为 <a href="F_Cyjb_Text_SourceReader_InvalidCharacter">InvalidCharacter</a>（如果没有更多的可用字符）。
 
 ## Exceptions
-&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.objectdisposedexception" target="_blank" rel="noopener noreferrer">ObjectDisposedException</a></td><td>当前 <a href="T_Cyjb_Text_SourceReader">SourceReader</a> 已关闭。</td></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>*idx* 小于 `0`。</td></tr></table>
+&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.objectdisposedexception" target="_blank" rel="noopener noreferrer">ObjectDisposedException</a></td><td>当前 <a href="T_Cyjb_Text_SourceReader">SourceReader</a> 已关闭。</td></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentoutofrangeexception" target="_blank" rel="noopener noreferrer">ArgumentOutOfRangeException</a></td><td>*offset* 小于 `0`。</td></tr></table>
 
 ## 参见
 
