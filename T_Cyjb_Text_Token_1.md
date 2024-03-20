@@ -6,7 +6,7 @@
 
 ## 继承层次
 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">System.Object</a><br />&nbsp;&nbsp;Cyjb.Text.Token(T)<br />
-**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.18+0b69d59fd5b673f20dc54b219e34e99c02b9cc72
+**Namespace:**&nbsp;<a href="N_Cyjb_Text">Cyjb.Text</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.19+9e786ee31736c5e4f4a6dae4132686b7c318b87f
 
 ## 语法
 
@@ -32,10 +32,10 @@ The Token(T) type exposes the following members.
 ## 属性
 &nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_Token_1_IsEndOfFile">IsEndOfFile</a></td><td>
 获取当前是否是表示文件结束的词法单元。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_Token_1_Kind">Kind</a></td><td>
-获取词法单元的类型。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_Token_1_Span">Span</a></td><td>
-获取词法单元的范围。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_Token_1_Text">Text</a></td><td>
-获取词法单元的文本。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_Token_1_Value">Value</a></td><td>
-获取词法单元的值。</td></tr></table>&nbsp;
+获取或设置词法单元的类型。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_Token_1_Span">Span</a></td><td>
+获取或设置词法单元的范围。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_Token_1_Text">Text</a></td><td>
+获取或设置词法单元的文本。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Text_Token_1_Value">Value</a></td><td>
+获取或设置词法单元的值。</td></tr></table>&nbsp;
 <a href="#token(*t*)-类">Back to Top</a>
 
 ## 方法
