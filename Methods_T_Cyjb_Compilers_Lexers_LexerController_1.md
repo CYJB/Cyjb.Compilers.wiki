@@ -9,10 +9,10 @@ The <a href="T_Cyjb_Compilers_Lexers_LexerController_1">LexerController(T)</a> g
 接受当前的匹配。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_Accept_1">Accept(T, Object)</a></td><td>
 接受当前的匹配，使用指定的标识符。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_BeginContext">BeginContext</a></td><td>
 将指定标签的上下文设置为当前的上下文。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_CreateToken">CreateToken</a></td><td>
-根据当前词法分析接受结果创建 <a href="T_Cyjb_Text_Token_1">Token(T)</a> 的新实例。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_Dispose">Dispose()</a></td><td>
+根据当前词法分析接受结果创建 <a href="T_Cyjb_Text_Token_1">Token(T)</a> 的新实例。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_CreateTokenizeError">CreateTokenizeError</a></td><td>
+创建词法分析错误。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_Dispose">Dispose()</a></td><td>
 执行与释放或重置非托管资源相关的应用程序定义的任务。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_Dispose_1">Dispose(Boolean)</a></td><td>
-执行与释放或重置非托管资源相关的应用程序定义的任务。</td></tr><tr><td>![受保护的方法](media/protmethod.gif "受保护的方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_EmitTokenizeError">EmitTokenizeError</a></td><td>
-触发词法分析错误的事件。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_EnterContext">EnterContext</a></td><td>
+执行与释放或重置非托管资源相关的应用程序定义的任务。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_EnterContext">EnterContext</a></td><td>
 进入指定上下文。</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="https://docs.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)" target="_blank" rel="noopener noreferrer">Equals</a></td><td>
 Determines whether the specified object is equal to the current object.
  (继承自 <a href="https://docs.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td>![公共方法](media/pubmethod.gif "公共方法")</td><td><a href="M_Cyjb_Compilers_Lexers_LexerController_1_ExitContext">ExitContext</a></td><td>

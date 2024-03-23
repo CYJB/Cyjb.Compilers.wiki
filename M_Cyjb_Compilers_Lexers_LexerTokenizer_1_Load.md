@@ -1,25 +1,22 @@
-# LexerTokenizer(*T*).Load 方法 (SourceReader)
+# LexerTokenizer(*T*).Load 方法 (StringView)
  
 
-加载指定的源读取器。
+加载指定的源码。
 
-**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.19+9e786ee31736c5e4f4a6dae4132686b7c318b87f
+**Namespace:**&nbsp;<a href="N_Cyjb_Compilers_Lexers">Cyjb.Compilers.Lexers</a><br />**Assembly:**&nbsp;Cyjb.Compilers.Runtime (in Cyjb.Compilers.Runtime.dll) Version: 1.0.20+d347ea0351607fb282fdf60a5301f9cccb3ab27e
 
 ## 语法
 
 **C#**<br />
 ``` C#
 public void Load(
-	SourceReader source
+	StringView source
 )
 ```
 
 
 #### 参数
-&nbsp;<dl><dt>source</dt><dd>Type: <a href="T_Cyjb_Text_SourceReader">Cyjb.Text.SourceReader</a><br />要加载的源读取器。</dd></dl>
-
-## Exceptions
-&nbsp;<table><tr><th>异常</th><th>条件</th></tr><tr><td><a href="https://docs.microsoft.com/dotnet/api/system.argumentnullexception" target="_blank" rel="noopener noreferrer">ArgumentNullException</a></td><td>*source* 为 `null`。</td></tr></table>
+&nbsp;<dl><dt>source</dt><dd>Type: StringView<br />要加载的源码。</dd></dl>
 
 ## 参见
 

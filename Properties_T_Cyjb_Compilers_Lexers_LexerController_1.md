@@ -5,7 +5,8 @@ The <a href="T_Cyjb_Compilers_Lexers_LexerController_1">LexerController(T)</a> g
 
 
 ## 属性
-&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerController_1_Candidates">Candidates</a></td><td>
+&nbsp;<table><tr><th></th><th>名称</th><th>说明</th></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerController_1_ActionHandler">ActionHandler</a></td><td>
+获取或设置动作的处理器。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerController_1_Candidates">Candidates</a></td><td>
 获取当前词法分析器剩余的候选类型。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerController_1_Context">Context</a></td><td>
 获取当前的上下文标签。</td></tr><tr><td>![受保护的属性](media/protproperty.gif "受保护的属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerController_1_InitialContext">InitialContext</a></td><td>
 获取初始上下文。</td></tr><tr><td>![公共属性](media/pubproperty.gif "公共属性")</td><td><a href="P_Cyjb_Compilers_Lexers_LexerController_1_Kind">Kind</a></td><td>
